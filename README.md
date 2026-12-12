@@ -6,15 +6,15 @@ ArkNchill is a media center for Windows, Linux, and Android TV. Browse movies an
 
 ## Downloads
 
-**Version 1.0.2** · [All releases](https://github.com/MateuszArk/ArkNchill/releases)
+**Version 1.0.3** · [All releases](https://github.com/MateuszArk/ArkNchill/releases)
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.2/ArkNchill-1.0.2-Windows-x64.exe) [![Download for Linux](https://img.shields.io/badge/Download_for_Linux-7547C8?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.2/ArkNchill-1.0.2-Linux-x86_64.tar.gz) [![Download for Android TV](https://img.shields.io/badge/Download_for_Android_TV-137D59?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.2/ArkNchill-1.0.2-Android-TV.apk)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.3/ArkNchill-1.0.3-Windows-x64.exe) [![Download for Linux](https://img.shields.io/badge/Download_for_Linux-7547C8?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.3/ArkNchill-1.0.3-Linux-x86_64.tar.gz) [![Download for Android TV](https://img.shields.io/badge/Download_for_Android_TV-137D59?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.3/ArkNchill-1.0.3-Android-TV.apk)
 
 | Platform | File |
 | --- | --- |
-| Android TV or Google TV running Android 8.0 or later | `ArkNchill-1.0.2-Android-TV.apk` |
-| Windows 64-bit | `ArkNchill-1.0.2-Windows-x64.exe` |
-| Linux x86_64 (CachyOS / Arch Linux, Python 3.14) | `ArkNchill-1.0.2-Linux-x86_64.tar.gz` |
+| Android TV or Google TV running Android 8.0 or later | `ArkNchill-1.0.3-Android-TV.apk` |
+| Windows 64-bit | `ArkNchill-1.0.3-Windows-x64.exe` |
+| Linux x86_64 (CachyOS / Arch Linux, Python 3.14) | `ArkNchill-1.0.3-Linux-x86_64.tar.gz` |
 
 GitHub automatically generates **Source code** archives from this documentation repository. For the app itself, use one of the three files above.
 
@@ -41,7 +41,7 @@ Download the EXE, open it, and follow the installer prompts.
 On CachyOS or Arch Linux, open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.0.2-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.0.3-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -66,13 +66,15 @@ Open **Add-ons → Add manifest** to enter a URL, or import `manifestlink.txt` f
 
 Browse movies and series from Netflix, HBO Max, Disney+ and other services. This third-party add-on provides catalogs only.
 
-**Windows and Linux** · Copy the manifest URL using the copy button in the code block.
+**Windows and Linux** · Open **Add-ons → Info**, choose **Streaming Catalogs · copy address**, then go back and select **Add add-on**. You can also copy the URL below.
 
 ```text
 https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json
 ```
 
-**Android TV** · [Download manifestlink.txt](https://github.com/MateuszArk/ArkNchill/raw/refs/heads/main/examples/streaming-catalogs/manifestlink.txt)
+**Android TV** · Open **Add-ons → Add manifest · Streaming Catalogs** to install it directly with your remote. If it is already installed, you will find it under **Installed**.
+
+For USB installation, [download manifestlink.txt](https://github.com/MateuszArk/ArkNchill/raw/refs/heads/main/examples/streaming-catalogs/manifestlink.txt)
 
 1. Save the file as `manifestlink.txt` in the top-level folder of a USB drive.
 2. Connect the drive to your TV and select **Add-ons → Add manifest from TXT file**.
