@@ -60,29 +60,38 @@ ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each a
 
 ### On Android TV
 
-Open **Add-ons → Add manifest** and enter the full URL. For long addresses, you can import a text file instead.
+Open **Add-ons → Add manifest** to enter a URL, or import `manifestlink.txt` from a USB drive. The file should contain just one manifest URL.
 
-1. On your computer, create a plain text file named `manifestlink.txt`. Paste a single manifest URL into it without quotes or extra text.
-2. Save the file to a USB drive and connect it to your TV.
-3. Open **Add-ons → Add manifest from TXT file** and select the file on the drive.
+### Streaming Catalogs
 
-### Streaming Catalogs for Android TV
+Browse movies and series from Netflix, HBO Max, Disney+ and other services. This third-party add-on provides catalogs only.
 
-[Download manifestlink.txt](https://github.com/MateuszArk/ArkNchill/raw/refs/heads/main/examples/streaming-catalogs/manifestlink.txt) or scan the QR code below and choose **Download raw file** on GitHub.
+**Windows and Linux** · Copy the manifest URL using the copy button in the code block.
 
-<img src="examples/streaming-catalogs/qr.svg" width="212" height="212" alt="Open the Streaming Catalogs TXT file on GitHub">
+```text
+https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json
+```
 
-Copy `manifestlink.txt` to the root of a USB drive. Connect it to your TV and select **Add-ons → Add manifest from TXT file**. Keep the filename unchanged.
+**Android TV** · [Download manifestlink.txt](https://github.com/MateuszArk/ArkNchill/raw/refs/heads/main/examples/streaming-catalogs/manifestlink.txt)
 
-This third-party add-on lists films and series from Netflix, HBO Max, Disney+ and other services. It does not provide playback or a subscription.
+1. Save the file as `manifestlink.txt` in the top-level folder of a USB drive.
+2. Connect the drive to your TV and select **Add-ons → Add manifest from TXT file**.
 
-### Example manifests
+<details>
+<summary>Show QR code for mobile download</summary>
+
+Scan the code and select **Download raw file** on GitHub.
+
+<img src="./examples/streaming-catalogs/qr.svg" width="196" height="196" alt="Streaming Catalogs file for Android TV">
+
+</details>
+
+### More example manifests
 
 | Add-on | Provides | URL to copy |
 | --- | --- | --- |
-| Cinemeta | Movie and TV catalogs | `https://v3-cinemeta.strem.io/manifest.json` |
-| Streaming Catalogs | Streaming service catalogs | [Manifest](https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json) · [TV file](https://github.com/MateuszArk/ArkNchill/blob/main/examples/streaming-catalogs/manifestlink.txt) |
-| Anime Kitsu | Anime catalog | `https://anime-kitsu.strem.fun/manifest.json` |
+| Cinemeta | Movies and series | `https://v3-cinemeta.strem.io/manifest.json` |
+| Anime Kitsu | Anime | `https://anime-kitsu.strem.fun/manifest.json` |
 | OpenSubtitles v3 | Subtitles | `https://opensubtitles-v3.strem.io/manifest.json` |
 
 **Seeing posters but no playback options?** Catalogs provide artwork and descriptions. To watch a title, you also need a playback source for it. Only access content you have permission to watch.
