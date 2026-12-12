@@ -6,7 +6,9 @@ ArkNchill is a media center for Windows, Linux, and Android TV. Browse movies an
 
 ## Downloads
 
-**Version 1.0.0 is pending publication.** Once it is available, open [Releases](https://github.com/MateuszArk/ArkNchill/releases), expand **Assets**, and choose the file for your device.
+**Version 1.0.0** · [All releases](https://github.com/MateuszArk/ArkNchill/releases)
+
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.0/ArkNchill-1.0.0-Windows-x64.exe) [![Download for Linux](https://img.shields.io/badge/Download_for_Linux-7547C8?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.0/ArkNchill-1.0.0-Linux-x86_64.tar.gz) [![Download for Android TV](https://img.shields.io/badge/Download_for_Android_TV-137D59?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.0/ArkNchill-1.0.0-Android-TV.apk)
 
 | Platform | File |
 | --- | --- |
