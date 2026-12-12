@@ -50,7 +50,7 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 
 ## How to add add-ons
 
-ArkNchill supports Stremio-compatible add-ons for catalogs, subtitles, and playback sources. Each add-on has a manifest URL ending in `/manifest.json`. If an add-on requires configuration, choose your settings on its website first and copy the URL it generates.
+ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each add-on has a manifest URL ending in `/manifest.json`. If an add-on requires configuration, choose your settings on its website first and copy the URL it generates.
 
 ### On Windows and Linux
 
@@ -66,11 +66,22 @@ Open **Add-ons → Add manifest** and enter the full URL. For long addresses, yo
 2. Save the file to a USB drive and connect it to your TV.
 3. Open **Add-ons → Add manifest from TXT file** and select the file on the drive.
 
+### Streaming Catalogs for Android TV
+
+[Download manifestlink.txt](https://github.com/MateuszArk/ArkNchill/raw/refs/heads/main/examples/streaming-catalogs/manifestlink.txt) or scan the QR code below and choose **Download raw file** on GitHub.
+
+<img src="examples/streaming-catalogs/qr.svg" width="212" height="212" alt="Open the Streaming Catalogs TXT file on GitHub">
+
+Copy `manifestlink.txt` to the root of a USB drive. Connect it to your TV and select **Add-ons → Add manifest from TXT file**. Keep the filename unchanged.
+
+This third-party add-on lists films and series from Netflix, HBO Max, Disney+ and other services. It does not provide playback or a subscription.
+
 ### Example manifests
 
 | Add-on | Provides | URL to copy |
 | --- | --- | --- |
 | Cinemeta | Movie and TV catalogs | `https://v3-cinemeta.strem.io/manifest.json` |
+| Streaming Catalogs | Streaming service catalogs | [Manifest](https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json) · [TV file](https://github.com/MateuszArk/ArkNchill/blob/main/examples/streaming-catalogs/manifestlink.txt) |
 | Anime Kitsu | Anime catalog | `https://anime-kitsu.strem.fun/manifest.json` |
 | OpenSubtitles v3 | Subtitles | `https://opensubtitles-v3.strem.io/manifest.json` |
 
