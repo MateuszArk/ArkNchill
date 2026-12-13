@@ -2,7 +2,7 @@
 
 ArkNchill is a media center for Windows, Linux, and Android TV. Browse movies and series, play local videos, and translate subtitles with AI. Use a gamepad on your computer or a remote on your TV.
 
-[Downloads](#downloads) · [Android TV](#android-tv-and-google-tv) · [Windows](#windows) · [Linux](#linux) · [Add-ons](#how-to-add-add-ons)
+[Downloads](#downloads) · [Android TV](#android-tv-and-google-tv) · [Windows](#windows) · [Linux](#linux) · [Add-ons](#how-to-add-add-ons) · [Audio setup](#audio-tracks-and-aiostreams)
 
 ## Downloads
 
@@ -51,6 +51,40 @@ bash install.sh
 ```
 
 Run the installer as your regular desktop user. If dependencies are missing, the installer may offer to update the system and install packages through pacman. Review the proposed changes before confirming.
+
+## Audio tracks and AIOStreams
+
+**Windows and CachyOS / Arch Linux · desktop version 1.0.7**  
+These instructions apply to the upcoming desktop update. Android TV remains on 1.0.6.
+
+Choose **Settings → Audio language**. The default is **None**, which leaves the regular source list unchanged. Pick a language to see sources with matching audio above **All sources**. ArkNchill checks the audio tracks inside each stream. A subtitle, a flag in the filename or a label such as `MULTI` or `CEE` alone cannot confirm a match. A language match can be a dub or a voice-over.
+
+### 1. Set up the main manifest for video and audio
+
+Already playing movies through AIOStreams? Keep your current manifest and go to step 2 if you want to search more sources.
+
+1. Open the [AIOStreams configurator](https://aiostreams.elfhosted.com/stremio/configure) and select **Start setup**.
+2. In **Services**, connect a supported service you use. Enter its credentials only on a trusted instance. In **Addons → Marketplace**, enable the add-ons that provide your playback sources.
+3. In **Filters**, choose the video quality and size you normally want. Under **Language**, prefer your audio language. Avoid making it required if some releases lack language labels.
+4. In **Save & Install**, set a unique password and choose **Create**. Save the UUID and password privately. Choose **Copy install link**.
+5. On either desktop platform, open **ArkNchill → Settings → Configure manifest URL → Paste from clipboard → Save and verify**. This link supplies your normal list of video sources.
+
+### 2. Optional — search more sources for audio
+
+If the main list has no match, a second AIOStreams configuration can search other releases without changing the list you use to choose video.
+
+1. Open the [configurator](https://aiostreams.elfhosted.com/stremio/configure) in a private window. Start a **new** setup so your main configuration stays intact. Connect your service again and choose additional compatible source add-ons where available.
+2. Under **Filters**, allow more resolutions, qualities and file sizes. Raise or clear **Result Limits** where available. Prefer the desired language and allow unlabelled results. For example, a 1080p release could provide the Polish track for your 4K video.
+3. Use **Save & Install → Create → Copy install link** again. Keep the second UUID and password. In ArkNchill, open **Settings → Configure manifest URL → Additional audio sources → Paste from clipboard**. Leave the main URL in place.
+4. Try the same title again. A second link with identical sources and filters may return only duplicates. Availability depends on the services and the release. See the [AIOStreams setup guide](https://docs.elfhosted.com/stremio-addons/guide/aiostreams-setup/) for hosting limits.
+
+### Playing a track
+
+- With **Automatically download audio** enabled, select a video source. If it already contains your language, no download is needed. Otherwise ArkNchill checks the other regular sources first and then the additional manifests for the same movie or episode.
+- Automatic matching checks the language and allows up to two seconds of difference in running time. Different cuts can still drift out of sync. Downloading one track may transfer as much data as the full video.
+- When the check finishes, select **Use downloaded audio** to start with that track, then **Play**. Leave it unchecked to keep the video's own audio. You can still play if the search fails.
+- During playback, open **Audio track** to switch to **Downloaded audio**, choose **Find audio** for a manual search, or **Add audio from file** for a local track. Adjust the audio delay if needed. The app remembers the timing for the matched track.
+- Downloaded tracks share a **2 GB** cache. ArkNchill removes the oldest eligible files when it needs space. Keep personal manifest links and keys out of screenshots and public issues.
 
 ## How to add add-ons
 
