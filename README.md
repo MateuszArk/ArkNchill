@@ -1,38 +1,47 @@
 # ArkNchill
 
-ArkNchill is a media center for Windows, Linux, and Android TV. Browse movies and series, play local videos, and translate subtitles with AI. Use a gamepad on your computer or a remote on your TV.
+ArkNchill is a media center for Windows, Linux, Android TV and ArkNchill OS. Browse movies and series, play local videos, and translate subtitles with AI. Use a gamepad on your computer or a remote on your TV.
 
-[Downloads](#downloads) · [Android TV](#android-tv-and-google-tv) · [Windows](#windows) · [Linux](#linux) · [Add-ons](#how-to-add-add-ons) · [Audio setup](#audio-tracks-and-aiostreams)
+[Downloads](#downloads) · [ArkNchill OS](#arknchill-os) · [Android TV](#android-tv-and-google-tv) · [Windows](#windows) · [Linux](#linux) · [Add-ons](#how-to-add-add-ons) · [Audio setup](#audio-tracks-and-aiostreams)
 
 ## Downloads
 
-**[ArkNchill 1.0.9 for Windows, Linux and Android TV](https://github.com/MateuszArk/ArkNchill/releases/tag/v1.0.9)** · [All releases](https://github.com/MateuszArk/ArkNchill/releases)
+Choose your platform below. GitHub’s **Latest** label currently points to the Android TV release. ArkNchill OS has its own update channel.
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.9/ArkNchill-1.0.9-Windows-x64.exe) [![Download for Linux](https://img.shields.io/badge/Download_for_Linux-7547C8?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.9/ArkNchill-1.0.9-Linux-x86_64.tar.gz) [![Download for Android TV](https://img.shields.io/badge/Download_for_Android_TV-137D59?style=for-the-badge)](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.9/ArkNchill-1.0.9-Android-TV.apk)
+| Platform | Download | Release notes |
+| --- | --- | --- |
+| Android TV or Google TV · Android 8 or later | [APK 1.1.2](https://github.com/MateuszArk/ArkNchill/releases/download/v1.1.2/ArkNchill-1.1.2-Android-TV.apk) | [Version display and catalog posters](https://github.com/MateuszArk/ArkNchill/releases/tag/v1.1.2) |
+| Windows x64 | [EXE 1.1.0](https://github.com/MateuszArk/ArkNchill/releases/download/v1.1.0/ArkNchill-1.1.0-Windows-x64.exe) | [Desktop playback improvements](https://github.com/MateuszArk/ArkNchill/releases/tag/v1.1.0) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.0](https://github.com/MateuszArk/ArkNchill/releases/download/v1.1.0/ArkNchill-1.1.0-Linux-x86_64.tar.gz) | [Desktop playback improvements](https://github.com/MateuszArk/ArkNchill/releases/tag/v1.1.0) |
+| ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
-| Platform | File |
-| --- | --- |
-| Android TV or Google TV running Android 8.0 or later | `ArkNchill-1.0.9-Android-TV.apk` |
-| Windows 64-bit | `ArkNchill-1.0.9-Windows-x64.exe` |
-| Linux x86_64 (CachyOS / Arch Linux, Python 3.14) | `ArkNchill-1.0.9-Linux-x86_64.tar.gz` |
+[All releases](https://github.com/MateuszArk/ArkNchill/releases) · GitHub’s **Source code** archives contain repository documentation. Use the platform downloads above to install ArkNchill.
 
-Choose the download button for your platform. GitHub’s **Source code** archives contain the documentation from this repository.
+### ArkNchill OS
+
+**Already installed?** Open **Settings → Check for updates**. The app verifies the package and restarts automatically without a password. The OS 0.8 image includes app 1.1.3. Updating to 1.1.5 adds display controls and WebP poster support. You can keep your installation and USB drive as they are.
+
+**First installation** · Follow the [ISO download and verification guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app). The download helper joins both parts and checks the full image. Write the complete ISO to a USB drive using Rufus in DD mode. Boot in UEFI mode and choose **1 — Live** to test your TV, dock and controls. Changes in Live mode are temporary.
+
+> **Back up your data before installing.** Option 2 erases all partitions on the selected internal drive. The drive must be at least 24 GiB. Option 4 checks the installation media and eligible drives without writing to disk.
+
+After updating, open **Settings → System → Displays** to choose **Single screen**, **Mirror** or **Extend**. For a docked handheld, select **Auto · External first** to use the TV when connected.
 
 ## Installation
 
 With multiple profiles, ArkNchill opens the profile picker at startup on Windows, Linux and Android TV. On Windows and Linux, new profiles have no PIN by default. Select **Create PIN** and enter four digits to protect a new profile.
 
-**New in 1.0.9** · Choose **Streaming → Open Browser** to open Google inside ArkNchill. Use the controller to browse on Windows and Linux, or the D-pad on Android TV. Android TV requires a working Android System WebView for this feature.
+Choose **Streaming → Open Browser** to open Google inside ArkNchill. Use the controller to browse on Windows and Linux, or the D-pad on Android TV. Android TV requires a working Android System WebView for this feature.
 
-To update an existing installation, open **Settings → Check for updates**. ArkNchill shows download progress and closes when the installer starts. The **GitHub** button opens this repository. On Android TV without a browser, scan the QR code with your phone.
+**Android TV** · Use **Settings → Check for updates** or install the APK above over your existing app. The GitHub button opens this repository or displays a QR code on TVs without a browser.
 
-Starting with 1.0.8, the app also checks the GitHub release page if the API is unavailable. Use the D-pad and confirm button to retry. If your older version cannot check for updates, download the matching package above and install it over the existing app.
+**Windows and Linux** · Older desktop apps check only the release marked Latest. When it contains only an APK, download the desktop package above to update to 1.1.0.
 
 ### Android TV and Google TV
 
 ArkNchill is currently unavailable on Google Play. You can install the APK from a USB drive without typing a download address with your remote.
 
-1. On a computer, download the [Android TV 1.0.9 APK](https://github.com/MateuszArk/ArkNchill/releases/download/v1.0.9/ArkNchill-1.0.9-Android-TV.apk). Copy it to a USB drive without extracting it.
+1. On a computer, download the [Android TV 1.1.2 APK](https://github.com/MateuszArk/ArkNchill/releases/download/v1.1.2/ArkNchill-1.1.2-Android-TV.apk). Copy it to a USB drive without extracting it.
 2. Connect the drive to your TV or streaming box. Open a file manager that supports USB storage. If you need one, install it from Google Play on your TV.
 3. Browse to the USB drive and open the APK. If Android asks for permission, select **Settings** and enable **Allow from this source** only for the file manager you are using.
 4. Go back, reopen the APK if necessary, and select **Install**. When installation finishes, select **Open**.
@@ -49,7 +58,7 @@ Download the EXE, open it, and follow the installer prompts.
 On CachyOS or Arch Linux, open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.0.9-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.1.0-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -60,11 +69,11 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 
 **Android TV and Google TV**
 
-Open **Settings → Audio language** and select a language. The default is **Off**. Sources that report a matching language through add-on metadata appear above **All sources**. The regular list stays available even if no matches are reported.
+Open **Settings → Audio language** and select a language. The default is **Off**. ArkNchill checks available audio tracks in the background and lists matching sources above **All sources**. Some providers block track inspection or omit language labels. The regular list stays available even if no matches are reported.
 
 The player prefers the selected language when the stream includes it. Open the **speaker** button during playback to check the actual supported tracks and switch between them. Unlabelled sources can still contain the language you want.
 
-**Windows and CachyOS / Arch Linux · desktop version 1.0.9**  
+**Windows and CachyOS / Arch Linux · desktop version 1.1.0**  
 The steps below cover both desktop platforms. Downloading audio from another stream and using a local audio file are desktop features.
 
 Choose **Settings → Audio language**. The default is **None**, which leaves the regular source list unchanged. Pick a language to see sources with matching audio above **All sources**. ArkNchill checks the audio tracks inside each stream. A subtitle, a flag in the filename or a label such as `MULTI` or `CEE` alone cannot confirm a match. A language match can be a dub or a voice-over.
@@ -107,6 +116,8 @@ ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each a
 3. Check that the add-on appears in the list.
 
 ### On Android TV
+
+To paste a link from your phone, open **Add-ons → Send link from phone**. Scan the QR code, paste the manifest URL and confirm the domain on your TV. Use a trusted local network because the link is sent over HTTP. The code works once and expires after two minutes.
 
 Open **Add-ons → Add manifest** to enter a URL, or import `manifestlink.txt` from a USB drive. The file should contain just one manifest URL.
 
