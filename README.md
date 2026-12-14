@@ -2,6 +2,17 @@
 
 **A media center you can control from the couch.** Browse your local collection and add-on catalogs, pick a soundtrack in your language and translate subtitles with AI. Use a TV remote, gamepad, mouse or keyboard.
 
+## Privacy and on-device translation
+
+**Subtitle translation runs on your device.** Once the required models are installed, you can translate local subtitle files offline. ArkNchill does not send subtitle text to a cloud translation service. You do not need an API key or a translation subscription.
+
+- **Windows, Linux and ArkNchill OS** run Argos or M2M100 translation models on the CPU using CTranslate2.
+- **Android TV and Google TV** use Google ML Kit for on-device translation. The SDK downloads language packs as needed and [sends usage and performance metrics to Google](https://developers.google.com/ml-kit/terms).
+
+**Local profiles** keep settings and playback history on the device. You can play local files and translate subtitles without creating an ArkNchill account.
+
+**Network access** is used for model downloads and update checks. Online catalogs, streams and subtitle searches contact the relevant providers. Depending on the feature, those providers may receive search terms, title identifiers or requests for specific files.
+
 ## Downloads
 
 Choose your device below. Each platform has its own update channel, so version numbers can differ. GitHub’s **Latest** badge applies to a single release.
