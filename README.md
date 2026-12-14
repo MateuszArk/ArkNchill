@@ -64,6 +64,46 @@ Follow the [USB setup guide](https://github.com/MateuszArk/ArkNchill/releases/ta
 
 </details>
 
+## Built-in browser and streaming services
+
+On **Windows, Arch Linux, CachyOS and ArkNchill OS**, open **Streaming services** to use YouTube, Crunchyroll, Netflix, Prime Video or Disney+ through their official websites in the built-in Chromium browser. **Open Browser** starts a separate private session at Google. Each service controls sign-in and playback. Protected video may require Widevine and compatible codecs, and some services restrict playback in embedded browsers.
+
+**On a handheld** such as a ROG Ally running Windows or Arch-based Linux, you can search for a title without switching to the desktop or tapping small controls. **On a TV**, you can leave the handheld in its dock and use a gamepad from the couch, even on websites designed for a mouse.
+
+<details>
+<summary><strong>Use a gamepad to search and play a video</strong></summary>
+
+For example, open **YouTube** and use the **left stick** to scroll. If the D-pad skips the search field, press **LB** to enable the pointer, move it with the **right stick** and press **A** to click. Press **X** to open the on-screen keyboard. Use the **D-pad** to move between keys and **A** to select them. Press **X** again to close the keyboard.
+
+These are Xbox button labels. On PlayStation controllers, use **L1**, **Cross** and **Square** for **LB**, **A** and **X** respectively.
+
+</details>
+
+<details>
+<summary><strong>Sign in on a personal handheld or a shared TV</strong></summary>
+
+**Personal handheld.** Select **Crunchyroll**, choose **Yes** when asked to keep the login session, then sign in on the official website. Reopen the same service tile under the same ArkNchill profile to reuse the session. The service may ask you to sign in again when the session expires.
+
+**Shared TV.** Select a service, choose **No**, then sign in on its website. Exit the service when finished. This discards the private session but leaves any previously saved session on disk. To end a saved session, open it and sign out on the service’s website.
+
+**Don’t ask again** saves your Yes or No preference for that service. Anyone who can open your ArkNchill profile may be able to use a saved session.
+
+</details>
+
+<details>
+<summary><strong>How sign-in data is stored</strong></summary>
+
+You enter your password directly on the provider’s website. ArkNchill stores cookies and site data to keep the session active. It does not save your password for autofill. Each ArkNchill profile has separate browser storage for each service.
+
+Persistent browser data and cache are stored under these directories by default.
+
+- **Windows** — `%LOCALAPPDATA%\ArkNchill\streaming`
+- **Linux and ArkNchill OS** — `~/.local/share/arknchill/streaming` or `$XDG_DATA_HOME/arknchill/streaming` if configured
+
+Treat these folders as private. Session cookies can grant access to an account.
+
+</details>
+
 ## First playback
 
 Open **Local Disk** to play your own files. To browse online, add a catalog and a compatible source you have permission to use. A catalog lists titles and artwork. It does not provide playback on its own.
