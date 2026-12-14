@@ -10,7 +10,7 @@ Choose your platform below. Each app has its own update channel. GitHub’s **La
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.1.6](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.6-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Android TV or Google TV · Android 8 or later | [APK 1.1.7](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.7-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 | Windows x64 | [EXE 1.1.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
 | Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.8](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.8-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.9](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
@@ -47,9 +47,11 @@ On Android TV, open **Settings → Performance** to set a preferred limit for ad
 
 ### Android TV and Google TV
 
+**Remote navigation** · In Settings, press Down from **Edit profile** to reach **Audio**, then Right for **Performance**. Press OK to open the selected option. In catalogs, Left and Right stay in one row. Up and Down keep your preferred column across rows of different lengths.
+
 ArkNchill is currently unavailable on Google Play. You can install the APK from a USB drive without typing a download address with your remote.
 
-1. On a computer, download the [Android TV 1.1.6 APK](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.6-Android-TV.apk). Copy it to a USB drive without extracting it.
+1. On a computer, download the [Android TV 1.1.7 APK](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.7-Android-TV.apk). Copy it to a USB drive without extracting it.
 2. Connect the drive to your TV or streaming box. Open a file manager that supports USB storage. If you need one, install it from Google Play on your TV.
 3. Browse to the USB drive and open the APK. If Android asks for permission, select **Settings** and enable **Allow from this source** only for the file manager you are using.
 4. Go back, reopen the APK if necessary, and select **Install**. When installation finishes, select **Open**.
