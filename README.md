@@ -10,16 +10,16 @@ Choose your platform below. Each app has its own update channel. GitHub’s **La
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.1.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.1.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.7](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.7-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.8](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.1.6](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.6-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.1.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.8](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.8-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.9](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 [All releases](https://github.com/MateuszArk/ArkNchill/releases) · GitHub’s **Source code** archives contain repository documentation. Use the platform downloads above to install ArkNchill.
 
 ### ArkNchill OS
 
-**Already installed?** Open **Settings → Check for updates**. The app verifies the package and restarts automatically without a password. The OS 0.8 image includes app 1.1.3. Updating to 1.1.8 adds display controls, WebP poster support, shared thumbnails and playback quality settings. You can keep your installation and USB drive as they are.
+**Already installed?** Open **Settings → Check for updates**. The app verifies the package and restarts automatically without a password. The OS 0.8 image includes app 1.1.3. Updating to 1.1.9 adds display controls, WebP poster support, shared thumbnails and playback quality settings. You can keep your installation and USB drive as they are.
 
 **First installation** · Follow the [ISO download and verification guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app). The download helper joins both parts and checks the full image. Write the complete ISO to a USB drive using Rufus in DD mode. Boot in UEFI mode and choose **1 — Live** to test your TV, dock and controls. Changes in Live mode are temporary.
 
@@ -41,7 +41,7 @@ Choose **Streaming → Open Browser** to open Google inside ArkNchill. Use the c
 
 On Windows, Linux and ArkNchill OS, open **Settings → Performance**. Auto starts at 720p and can switch to 1080p when the source and rendering speed allow it. Select 720p, 1080p or 4K to set an output limit without resizing the interface. GPU acceleration is optional and off by default. Try 720p if playback stutters.
 
-Windows 1.1.6, Linux 1.1.7 and OS app 1.1.8 use the same video display path with GPU acceleration on or off. If audio continues while the picture freezes, update the app first. If the problem persists, turn off GPU acceleration and reopen the film.
+Windows 1.1.7, Linux 1.1.8 and OS app 1.1.9 use the same video display path with GPU acceleration on or off. If audio continues while the picture freezes, update the app first. If the problem persists, turn off GPU acceleration and reopen the film.
 
 On Android TV, open **Settings → Performance** to set a preferred limit for adaptive tracks. Single-quality streams can exceed that limit.
 
@@ -49,7 +49,7 @@ On Android TV, open **Settings → Performance** to set a preferred limit for ad
 
 ArkNchill is currently unavailable on Google Play. You can install the APK from a USB drive without typing a download address with your remote.
 
-1. On a computer, download the [Android TV 1.1.5 APK](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.5-Android-TV.apk). Copy it to a USB drive without extracting it.
+1. On a computer, download the [Android TV 1.1.6 APK](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.6-Android-TV.apk). Copy it to a USB drive without extracting it.
 2. Connect the drive to your TV or streaming box. Open a file manager that supports USB storage. If you need one, install it from Google Play on your TV.
 3. Browse to the USB drive and open the APK. If Android asks for permission, select **Settings** and enable **Allow from this source** only for the file manager you are using.
 4. Go back, reopen the APK if necessary, and select **Install**. When installation finishes, select **Open**.
@@ -68,7 +68,7 @@ Download the EXE, open it, and follow the installer prompts.
 On CachyOS or Arch Linux, open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.1.7-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.1.8-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -79,11 +79,11 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 
 **Android TV and Google TV**
 
-Open **Settings → Audio** and select a language. The default is **Off**. ArkNchill checks available audio tracks in the background and lists matching sources above **All sources**. Some providers block track inspection or omit language labels. The regular list stays available even if no matches are reported. Use **Stop** beside the progress counter or **Search again** to repeat the checks. Android TV searches tracks included in the streams.
+Open **Settings → Audio** and select a language. The default is **Off**. ArkNchill checks available audio tracks in the background and lists matching sources above **All sources**. Some providers block track inspection or omit language labels. The regular list stays available even if no matches are reported. Use **Stop** beside the progress counter or **Search again** to repeat the checks. Android TV searches tracks included in the streams. Choose **Search only** or **Off**. Off keeps your language for next time. When the selected audio track matches, subtitles start off and AI translation does not run automatically. You can still enable subtitles in the player.
 
 The player prefers the selected language when the stream includes it. Open the **speaker** button during playback to check the actual supported tracks and switch between them. Unlabelled sources can still contain the language you want.
 
-**Windows 1.1.6, CachyOS / Arch Linux 1.1.7 and ArkNchill OS app 1.1.8**  
+**Windows 1.1.7, CachyOS / Arch Linux 1.1.8 and ArkNchill OS app 1.1.9**  
 The steps below cover both desktop platforms. Downloading audio from another stream and using a local audio file are desktop features.
 
 Choose **Settings → Audio**. The default is **None**, which leaves the regular source list unchanged. Pick a language to see sources with matching audio above **All sources**. ArkNchill checks the audio tracks inside each stream. A subtitle, a flag in the filename or a label such as `MULTI` or `CEE` alone cannot confirm a match. A language match can be a dub or a voice-over.
@@ -109,7 +109,8 @@ If the main list has no match, a second AIOStreams configuration can search othe
 
 ### Playing a track
 
-- In **Settings → Audio**, choose **Search only** to highlight matches without downloading audio. Choose **Search and download** to look for compatible audio online.
+- In **Settings → Audio**, choose **Search only** to highlight matches without downloading audio. Choose **Search and download** to look for compatible audio online. **Off** stops automatic audio search, selection and downloads while keeping your language preference.
+- When the active audio track matches your preference, playback starts without subtitles or automatic AI translation. This also applies to downloaded audio you select. You can still enable subtitles manually. If there is no match or audio mode is off, your usual subtitle settings apply.
 - Select **Stop** beside the progress counter to skip the search and automatic download for this list. Pick any source immediately. **Search again** restores your preferred mode. When a search has finished, **Skip download** lets you bypass automatic downloads.
 - With **Search and download** enabled, select a video source. If it already contains your language, no download is needed. Otherwise ArkNchill checks the other regular sources first and then the additional manifests for the same movie or episode.
 - Automatic matching checks the language and allows up to two seconds of difference in running time. Different cuts can still drift out of sync. Downloading one track may transfer as much data as the full video.
