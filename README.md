@@ -12,7 +12,7 @@ Choose your platform below. Each app has its own update channel. GitHub’s **La
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.1.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 | Windows x64 | [EXE 1.1.4](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.4-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.5](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.5-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.6](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 [All releases](https://github.com/MateuszArk/ArkNchill/releases) · GitHub’s **Source code** archives contain repository documentation. Use the platform downloads above to install ArkNchill.
@@ -61,10 +61,12 @@ Download the EXE, open it, and follow the installer prompts.
 
 ### Linux
 
+**KDE menu fix in Linux 1.1.5** · If the menu still opens an older copy after updating to 1.1.4, close ArkNchill and run `kbuildsycoca6 --noincremental` in Konsole. Reopen ArkNchill from the menu and choose **Settings → Check for updates** to install 1.1.5. Future updates keep the same launch path.
+
 On CachyOS or Arch Linux, open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.1.4-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.1.5-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -79,7 +81,7 @@ Open **Settings → Audio language** and select a language. The default is **Off
 
 The player prefers the selected language when the stream includes it. Open the **speaker** button during playback to check the actual supported tracks and switch between them. Unlabelled sources can still contain the language you want.
 
-**Windows 1.1.4 and CachyOS / Arch Linux 1.1.4**  
+**Windows 1.1.4 and CachyOS / Arch Linux 1.1.5**  
 The steps below cover both desktop platforms. Downloading audio from another stream and using a local audio file are desktop features.
 
 Choose **Settings → Audio language**. The default is **None**, which leaves the regular source list unchanged. Pick a language to see sources with matching audio above **All sources**. ArkNchill checks the audio tracks inside each stream. A subtitle, a flag in the filename or a label such as `MULTI` or `CEE` alone cannot confirm a match. A language match can be a dub or a voice-over.
