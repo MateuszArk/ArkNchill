@@ -12,14 +12,14 @@ Choose your platform below. Each app has its own update channel. GitHub’s **La
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.1.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 | Windows x64 | [EXE 1.1.4](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.4-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.5](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.5-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.6](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.1.6](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.1.6-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI PCs and handhelds | [ISO 0.8 and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.1.7](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 [All releases](https://github.com/MateuszArk/ArkNchill/releases) · GitHub’s **Source code** archives contain repository documentation. Use the platform downloads above to install ArkNchill.
 
 ### ArkNchill OS
 
-**Already installed?** Open **Settings → Check for updates**. The app verifies the package and restarts automatically without a password. The OS 0.8 image includes app 1.1.3. Updating to 1.1.6 adds display controls, WebP poster support, shared thumbnails and playback quality settings. You can keep your installation and USB drive as they are.
+**Already installed?** Open **Settings → Check for updates**. The app verifies the package and restarts automatically without a password. The OS 0.8 image includes app 1.1.3. Updating to 1.1.7 adds display controls, WebP poster support, shared thumbnails and playback quality settings. You can keep your installation and USB drive as they are.
 
 **First installation** · Follow the [ISO download and verification guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app). The download helper joins both parts and checks the full image. Write the complete ISO to a USB drive using Rufus in DD mode. Boot in UEFI mode and choose **1 — Live** to test your TV, dock and controls. Changes in Live mode are temporary.
 
@@ -41,6 +41,8 @@ Choose **Streaming → Open Browser** to open Google inside ArkNchill. Use the c
 
 On Windows, Linux and ArkNchill OS, open **Settings → Appearance**. Auto starts at 720p and can switch to 1080p when the source and rendering speed allow it. Select 720p, 1080p or 4K to set an output limit without resizing the interface. GPU acceleration is optional and off by default. Try 720p if playback stutters.
 
+Linux 1.1.6 and OS app 1.1.7 use the same video display path with GPU acceleration on or off. If audio continues while the picture freezes, update the app first. If the problem persists, turn off GPU acceleration and reopen the film.
+
 On Android TV, open **Settings → Video** to set a preferred limit for adaptive tracks. Single-quality streams can exceed that limit.
 
 ### Android TV and Google TV
@@ -61,12 +63,12 @@ Download the EXE, open it, and follow the installer prompts.
 
 ### Linux
 
-**KDE menu fix in Linux 1.1.5** · If the menu still opens an older copy after updating to 1.1.4, close ArkNchill and run `kbuildsycoca6 --noincremental` in Konsole. Reopen ArkNchill from the menu and choose **Settings → Check for updates** to install 1.1.5. Future updates keep the same launch path.
+**KDE menu fix in Linux 1.1.5** · If the menu still opens an older copy after updating to 1.1.4, close ArkNchill and run `kbuildsycoca6 --noincremental` in Konsole. Reopen ArkNchill from the menu and choose **Settings → Check for updates** to install the latest Linux version. Future updates keep the same launch path.
 
 On CachyOS or Arch Linux, open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.1.5-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.1.6-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -81,7 +83,7 @@ Open **Settings → Audio language** and select a language. The default is **Off
 
 The player prefers the selected language when the stream includes it. Open the **speaker** button during playback to check the actual supported tracks and switch between them. Unlabelled sources can still contain the language you want.
 
-**Windows 1.1.4 and CachyOS / Arch Linux 1.1.5**  
+**Windows 1.1.4 and CachyOS / Arch Linux 1.1.6**  
 The steps below cover both desktop platforms. Downloading audio from another stream and using a local audio file are desktop features.
 
 Choose **Settings → Audio language**. The default is **None**, which leaves the regular source list unchanged. Pick a language to see sources with matching audio above **All sources**. ArkNchill checks the audio tracks inside each stream. A subtitle, a flag in the filename or a label such as `MULTI` or `CEE` alone cannot confirm a match. A language match can be a dub or a voice-over.
