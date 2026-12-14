@@ -2,6 +2,8 @@
 
 **A media center you can control from the couch.** Browse your local collection and add-on catalogs, pick a soundtrack in your language and translate subtitles with AI. Use a TV remote, gamepad, mouse or keyboard.
 
+[Downloads](#downloads) · [Screenshots](#screenshots) · [ArkNchill OS](#arknchill-os) · [Audio](#audio-matching) · [FAQ](#faq)
+
 ## Privacy and on-device translation
 
 **Subtitle translation runs on your device.** Once the required models are installed, you can translate local subtitle files offline. ArkNchill does not send subtitle text to a cloud translation service. You do not need an API key or a translation subscription.
@@ -25,6 +27,16 @@ Choose your device below. Each platform has its own update channel, so version n
 | ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
+
+## Screenshots
+
+ArkNchill 1.2.0 on Linux. Select an image to see it at full size.
+
+| Streaming services | On-screen keyboard |
+| :---: | :---: |
+| [![Streaming service tiles and Open Browser](./assets/streaming_platforms.png)](./assets/streaming_platforms.png) | [![Title search with the on-screen keyboard](./assets/search.png)](./assets/search.png) |
+| **Audio matching** | **On-device translation** |
+| [![Polish audio with Search and download selected](./assets/audio_settings.png)](./assets/audio_settings.png) | [![Argos and M2M100 translation settings](./assets/ai_settings.png)](./assets/ai_settings.png) |
 
 ## Installation
 
@@ -57,12 +69,15 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 
 </details>
 
-<details>
-<summary><strong>ArkNchill OS for a dedicated media PC</strong></summary>
+## ArkNchill OS
 
-Follow the [USB setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) to assemble and verify the image. Try Live mode before installing. **Installation erases the selected drive.** After installation, check for app updates in Settings.
+ArkNchill OS boots directly into the media center on a compatible x86_64 UEFI PC. Use it on a mini PC connected to a TV, a laptop or a docked handheld. For a computer you also use for work or gaming, the standalone app lets you keep your current operating system.
 
-</details>
+- **Try your hardware first.** Boot the USB drive in Live mode to test Wi-Fi, sound, your display, USB receivers and controllers. Live changes are temporary.
+- **Connect a TV.** After updating the app, open **Settings → System → Displays**. Auto prefers an external display. Choose a specific screen, mirror compatible displays or extend the desktop.
+- **Play local media.** Open a USB drive or use a compatible optical drive for DVD-Video and Blu-ray. Encrypted discs and interactive menus may not work.
+
+[USB and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installation erases the selected drive.** Back it up first. Once installed, use **Settings → Check for updates** for app updates without rewriting the USB drive.
 
 ## Built-in browser and streaming services
 
@@ -131,16 +146,23 @@ Keep personal manifest URLs private. They can contain account credentials.
 
 </details>
 
-<details>
-<summary><strong>Choose audio, subtitles and video quality</strong></summary>
+## Audio matching
 
-In **Settings → Audio**, pick a language. **Off** skips track checks. **Search only** finds streams with matching audio. On desktop and ArkNchill OS, **Search and download** can also retrieve a separate track when available. Choose **Stop** to skip the search for this selection or **Search again** to retry.
+Choose a preferred language in **Settings → Audio**. For example, select Polish to see sources with Polish audio above the full list. A language match can include a dub, voice-over or commentary. Some providers omit track labels or block inspection.
 
-When matching audio is selected, subtitles and automatic translation start disabled. You can enable subtitles in the player.
+| Mode | What happens when you choose a title | Availability |
+| --- | --- | --- |
+| Off | Skip automatic audio checks and downloads. | All platforms |
+| Search only | Check available streams for matching tracks and prefer the selected language during playback. | All platforms |
+| Search and download | Also look for a separate audio track if the chosen source lacks one. Availability depends on your configured sources. | Windows, Linux and ArkNchill OS |
 
-On TV, a 1080p preference cannot convert a fixed 4K stream. If playback stutters, choose a 1080p source directly.
+Want to watch with subtitles instead? Select **Stop** and choose a source manually to skip the automatic download for that selection. **Search again** restarts the check without leaving the list.
 
-</details>
+When the preferred audio track plays, subtitles and automatic translation start off. You can turn subtitles back on in the player.
+
+## Controls and local profiles
+
+**From the couch**, browse with the D-pad and enter titles on the on-screen keyboard. On Windows, Linux and ArkNchill OS, adjust the size of the interface and keyboard under **Settings → Appearance**. Controller prompts adapt to recognized Xbox, PlayStation and Switch controllers. Android TV keeps the player free of gamepad hints so you can use the remote without extra icons.
 
 <details>
 <summary><strong>Control the player with a gamepad</strong></summary>
@@ -148,6 +170,45 @@ On TV, a 1080p preference cannot convert a fixed 4K stream. If playback stutters
 Press **Up** on the D-pad to focus the timeline, **Left / Right** to seek in five-second steps and **Down** to return to the buttons.
 
 On Windows, Linux and ArkNchill OS, use **LB** to show or hide the controls. **RB** starts the next episode when the button appears. **X** opens subtitle sync on Xbox. Translation messages appear above the controls.
+
+</details>
+
+**On a shared device**, create a local profile for each viewer. Each profile keeps its own viewing history and preferences. Add an optional four-digit PIN to restrict access through the profile picker. On desktop and ArkNchill OS, saved browser sessions are also separate for each profile. A profile PIN does not encrypt files on disk.
+
+## FAQ
+
+<details>
+<summary><strong>Is ArkNchill free? Do I need an account?</strong></summary>
+
+The packages on this page are free to download. Local playback and on-device translation do not require an ArkNchill account. Third-party services may require their own login or subscription.
+
+</details>
+
+<details>
+<summary><strong>Does ArkNchill include movies or TV subscriptions?</strong></summary>
+
+No. You supply your own media or connect services you have access to. A catalog can show posters and descriptions without providing a playable source.
+
+</details>
+
+<details>
+<summary><strong>What works offline? Do I need a dedicated GPU?</strong></summary>
+
+You can play local media and translate local subtitles once the required models are installed. Desktop and OS translation runs on the CPU. Android TV uses on-device ML Kit. Online catalogs, streams, model downloads and update checks need a connection.
+
+</details>
+
+<details>
+<summary><strong>Why does a 4K stream still stutter with 1080p selected on TV?</strong></summary>
+
+A quality limit can select a lower resolution when the stream provides one. It cannot convert a fixed 4K source into a lower-bandwidth stream. Choose a separate 1080p source to reduce network and decoding requirements.
+
+</details>
+
+<details>
+<summary><strong>Why are the version numbers different?</strong></summary>
+
+Windows, Linux, Android TV and the ArkNchill OS app update independently. Use the update check on your device. The OS image has its own version because app updates can ship without a new system image.
 
 </details>
 
