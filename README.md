@@ -22,9 +22,9 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.0-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.0-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Windows x64 | [EXE 1.2.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.2](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.2-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -60,7 +60,7 @@ Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from t
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.2.1-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.2.2-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
