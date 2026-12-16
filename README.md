@@ -22,9 +22,9 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.0-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.1.9](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.9-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.0-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.2](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Windows x64 | [EXE 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.0-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -60,7 +60,7 @@ Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from t
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.2.0-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.2.1-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -74,6 +74,7 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 ArkNchill OS boots directly into the media center on a compatible x86_64 UEFI PC. Use it on a mini PC connected to a TV, a laptop or a docked handheld. For a computer you also use for work or gaming, the standalone app lets you keep your current operating system.
 
 - **Try your hardware first.** Boot the USB drive in Live mode to test Wi-Fi, sound, your display, USB receivers and controllers. Live changes are temporary.
+- **Check the battery.** On devices that report a system battery, open **Settings → System** or the screen options drawer for the charge level and charging status.
 - **Adjust system volume.** Standard volume and mute keys work in the app and built-in browser when the OS delivers those keys. Hold a volume key to repeat in 5% steps. Hardware support varies by device.
 - **Lock fullscreen.** Under **Settings → System**, turn **Always at fullscreen** on to disable window switching. Turn it off to use Y, F or F11 without changing your preference.
 - **Connect a TV.** After updating the app, open **Settings → System → Displays**. Auto prefers an external display. Choose a specific screen, mirror compatible displays or extend the desktop.
@@ -184,7 +185,7 @@ When the preferred audio track plays, subtitles and automatic translation start 
 
 Press **Up** on the D-pad to focus the timeline, **Left / Right** to seek in five-second steps and **Down** to return to the buttons.
 
-On Windows, Linux and ArkNchill OS, use **LB** to show or hide the controls. **RB** starts the next episode when the button appears. **X** opens subtitle sync on Xbox. Translation messages appear above the controls.
+On Windows, Linux and ArkNchill OS, use **LB** to show or hide the controls. **RB** starts the next episode when the button appears. **X** opens subtitle sync on Xbox. Subtitle and translation notices stay above the controls. Active percentage updates remain visible until completion. Results, errors and notices without a percentage disappear after 15 seconds. The bar under the message shows the time remaining.
 
 </details>
 
