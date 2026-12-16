@@ -21,10 +21,10 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.1.9](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.1.9-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.0-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 | Windows x64 | [EXE 1.1.9](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.1.9-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
 | Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.0](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.0-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.2](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -74,12 +74,25 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 ArkNchill OS boots directly into the media center on a compatible x86_64 UEFI PC. Use it on a mini PC connected to a TV, a laptop or a docked handheld. For a computer you also use for work or gaming, the standalone app lets you keep your current operating system.
 
 - **Try your hardware first.** Boot the USB drive in Live mode to test Wi-Fi, sound, your display, USB receivers and controllers. Live changes are temporary.
+- **Adjust system volume.** Standard volume and mute keys work in the app and built-in browser when the OS delivers those keys. Hold a volume key to repeat in 5% steps. Hardware support varies by device.
+- **Lock fullscreen.** Under **Settings → System**, turn **Always at fullscreen** on to disable window switching. Turn it off to use Y, F or F11 without changing your preference.
 - **Connect a TV.** After updating the app, open **Settings → System → Displays**. Auto prefers an external display. Choose a specific screen, mirror compatible displays or extend the desktop.
 - **Play local media.** Open a USB drive or use a compatible optical drive for DVD-Video and Blu-ray. Encrypted discs and interactive menus may not work.
 
 [USB and installation guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installation erases the selected drive.** Back it up first. Once installed, use **Settings → Check for updates** for app updates without rewriting the USB drive.
 
 ## Built-in browser and streaming services
+
+<details>
+<summary><strong>Android TV and Google TV · browse with a remote</strong></summary>
+
+Choose **Open Browser** in Streaming services. Move the dot with the D-pad and press **OK** to click. Keep moving past the top or bottom edge to scroll. Hold **OK** over a link or text to copy it.
+
+Press **Back** to open the menu. From there you can return to the previous page, search, paste, manage up to four tabs or exit. Switching tabs may reload a page. **History** keeps up to 40 recent page addresses per profile. Use **Clear history** to remove the list. This does not clear WebView cookies or sign you out. WebView site data may be shared across TV profiles.
+
+</details>
+
+### Windows, Linux and ArkNchill OS
 
 On **Windows, Arch Linux, CachyOS and ArkNchill OS**, open **Streaming services** to use YouTube, Crunchyroll, Netflix, Prime Video or Disney+ through their official websites in the built-in Chromium browser. **Open Browser** starts a separate private session at Google. Each service controls sign-in and playback. Protected video may require Widevine and compatible codecs, and some services restrict playback in embedded browsers.
 
@@ -135,6 +148,8 @@ ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each a
 3. Check that the add-on appears in the list.
 
 ### On Android TV
+
+Choose **Add-ons → More add-ons (open browser)**. Select a manifest link and choose **Open in Add-ons**. Review the address before confirming. Alternatively, hold **OK** over the link, choose **Copy**, then exit the browser and select **Paste manifest link** in Add-ons. Use direct import for private links to keep them out of the system clipboard.
 
 To paste a link from your phone, open **Add-ons → Send link from phone**. Scan the QR code, paste the manifest URL and confirm the domain on your TV. Use a trusted local network because the link is sent over HTTP. The code works once and expires after two minutes.
 
