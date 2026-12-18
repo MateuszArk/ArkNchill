@@ -21,7 +21,7 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.2.3](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.3-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 | Windows x64 | [EXE 1.2.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
 | Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.8](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.8-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.0](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
@@ -190,6 +190,8 @@ When the preferred audio track plays, subtitles and automatic translation start 
 ## Controls and local profiles
 
 **Home navigation** · On Windows, Linux and ArkNchill OS, press **RB** to move through Library, My list, Local disk (Local media on ArkNchill OS), Movies, Series and Add-ons. The next four steps highlight Search, Settings, the add-on manager and Streaming services. Press **A** to open a shortcut. After Streaming, **RB** returns to the top of Library. **LB** follows the same route in reverse.
+
+On Android TV, open **Settings** and highlight **Interface volume** or **Player volume**. Press **Left** or **Right** to adjust the slider in 5% steps. Press **Up** or **Down** to move between rows. Changes save automatically.
 
 On Android TV, **R1** and **L1** cycle through the TV tabs in both directions. From Settings, **R1** returns to Library.
 
