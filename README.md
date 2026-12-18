@@ -21,10 +21,10 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.2.2](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.2-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.2.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.7](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.7-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.3](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.3-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.2.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.8](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.8-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.0](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -71,7 +71,7 @@ Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from t
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.2.7-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.2.8-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -188,6 +188,10 @@ Want to watch with subtitles instead? Select **Stop** and choose a source manual
 When the preferred audio track plays, subtitles and automatic translation start off. You can turn subtitles back on in the player.
 
 ## Controls and local profiles
+
+**Home navigation** · On Windows, Linux and ArkNchill OS, press **RB** to move through Library, My list, Local disk (Local media on ArkNchill OS), Movies, Series and Add-ons. The next four steps highlight Search, Settings, the add-on manager and Streaming services. Press **A** to open a shortcut. After Streaming, **RB** returns to the top of Library. **LB** follows the same route in reverse.
+
+On Android TV, **R1** and **L1** cycle through the TV tabs in both directions. From Settings, **R1** returns to Library.
 
 **From the couch**, browse with the D-pad and enter titles on the on-screen keyboard. On Windows, Linux and ArkNchill OS, adjust the size of the interface and keyboard under **Settings → Appearance**. Controller prompts adapt to recognized Xbox, PlayStation and Switch controllers. Android TV keeps the player free of gamepad hints so you can use the remote without extra icons.
 
