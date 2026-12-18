@@ -22,9 +22,9 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.2.2](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.2-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.2.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.6](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.6-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.8](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Windows x64 | [EXE 1.2.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.7](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.7-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -36,7 +36,7 @@ Choose your device below. Each platform has its own update channel, so version n
 | :---: | :---: |
 | [![GPU acceleration enabled and force software decode disabled](./assets/cinema-performance.png)](./assets/cinema-performance.png) | [![Polish audio with Search and download selected](./assets/cinema-audio.png)](./assets/cinema-audio.png) |
 
-On Linux, Windows and ArkNchill OS, use the D-pad to select a category. Press **Right** to enter it, **Confirm** to change an option and **Left** from the first column to return. You can also click anywhere in a row. **Settings → Appearance → Smooth transitions** controls animations.
+On Linux, Windows and ArkNchill OS, use the D-pad to select a category. Press **Right** to enter it, **Confirm** to change an option and **Left** from the first column to return to the category list. **Back** or **Esc** from a top-level category closes Settings and returns you to the screen you came from. Inside a picker or dialog, it closes just that step. **Settings → Appearance → Smooth transitions** controls animations.
 
 <details>
 <summary>Earlier Linux screenshots · 1.2.0</summary>
@@ -71,7 +71,7 @@ Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from t
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.2.6-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.2.7-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
