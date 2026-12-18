@@ -30,24 +30,42 @@ Choose your device below. Each platform has its own update channel, so version n
 
 ## Screenshots
 
-**Cinema settings on Linux 1.2.5** · Select an image to see it at full size.
+**ArkNchill for Linux 1.2.9** · Cinema theme with a sample library. Select any screenshot to view it at full size.
 
-| Performance switches | Audio language and search mode |
+[![Last Signal in the Library with Resume selected and four recently played titles below](./assets/screenshots/library.png)](./assets/screenshots/library.png)
+
+| Streaming services | On-screen keyboard |
 | :---: | :---: |
-| [![GPU acceleration enabled and force software decode disabled](./assets/cinema-performance.png)](./assets/cinema-performance.png) | [![Polish audio with Search and download selected](./assets/cinema-audio.png)](./assets/cinema-audio.png) |
+| [![Streaming shortcuts with Open Browser selected](./assets/screenshots/streaming.png)](./assets/screenshots/streaming.png) | [![Searching for Last Signal with the on-screen keyboard](./assets/screenshots/search.png)](./assets/screenshots/search.png) |
+
+<details>
+<summary><strong>Audio, subtitle translation and performance</strong></summary>
+
+| Audio matching | Local subtitle translation |
+| :---: | :---: |
+| [![Polish selected as the audio language with Search and download enabled](./assets/screenshots/audio.png)](./assets/screenshots/audio.png) | [![Argos settings with English to Polish translation enabled](./assets/screenshots/ai.png)](./assets/screenshots/ai.png) |
+| **Volume controls** | **Video decoding** |
+| [![Separate sliders for interface sounds and the default player volume](./assets/screenshots/sound.png)](./assets/screenshots/sound.png) | [![GPU acceleration enabled and software decoding override disabled](./assets/screenshots/performance.png)](./assets/screenshots/performance.png) |
 
 On Linux, Windows and ArkNchill OS, move up or down the **Settings** list to preview a category. Press **Right** to enter a panel and **Left / Right** to adjust a slider. **Back** or **Esc** closes the current picker, returns from a panel to the category list, or leaves Settings when the list has focus.
 
 Choose **Appearance → Theme → Cinema** for the orange accent. The timer, interface size and drawer transparency are in **Appearance**. Use **Profiles** to switch or edit a profile and **Add-ons** to manage subtitle sources. The GitHub link is under **Check for updates**.
 
-<details>
-<summary>Earlier Linux screenshots · 1.2.0</summary>
+</details>
 
-| Streaming services | On-screen keyboard |
-| :---: | :---: |
-| [![Streaming service tiles and Open Browser](./assets/streaming_platforms.png)](./assets/streaming_platforms.png) | [![Title search with the on-screen keyboard](./assets/search.png)](./assets/search.png) |
-| **Audio matching** | **On-device translation** |
-| [![Polish audio with Search and download selected](./assets/audio_settings.png)](./assets/audio_settings.png) | [![Argos and M2M100 translation settings](./assets/ai_settings.png)](./assets/ai_settings.png) |
+<details>
+<summary><strong>Local profiles</strong></summary>
+
+[![Profile settings with Switch profile and Edit profile](./assets/screenshots/profiles.png)](./assets/screenshots/profiles.png)
+
+</details>
+
+<details>
+<summary><strong>ArkNchill OS · App 1.3.1</strong></summary>
+
+The display picker shows a sample setup with a built-in display and an external 4K screen. Open **Settings → System → Displays** to choose which one to use.
+
+[![Automatic selection of an external 4K display with single screen, mirror and extend options](./assets/screenshots/displays.png)](./assets/screenshots/displays.png)
 
 </details>
 
