@@ -15,6 +15,12 @@ On Windows, Linux and ArkNchill OS, open **Settings → AI translation** to set 
 
 Select **Test translation** in Contextual mode to compare both versions of a longer sentence. The test uses the installed model. Changing the mode takes effect on the next translation.
 
+When both models are enabled for the same target language, ArkNchill tries Argos first and falls back to M2M100 if the language pair is unavailable or Argos fails.
+
+**Image subtitles and timing on desktop and ArkNchill OS**
+
+For supported image tracks such as Blu-ray PGS, local OCR requires Tesseract and language data for the source language. To align external subtitles, open **Subtitles → Synchronize subtitles** and choose an embedded dialogue track as the timing reference. If you have installed Silero VAD, you can also start speech detection manually. Adjusting the delay yourself cancels any pending synchronization.
+
 **Local profiles** keep settings and playback history on the device. You can play local files and translate subtitles without creating an ArkNchill account.
 
 **Network access** is used for model downloads and update checks. Online catalogs, streams and subtitle searches contact the relevant providers. Depending on the feature, those providers may receive search terms, title identifiers or requests for specific files.
@@ -25,10 +31,10 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.2.6](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.6-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.9-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.0](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.0-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.2](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.7](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.7-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.3.0](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.0-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -87,6 +93,8 @@ Transfer the APK to your TV using a USB drive. Open it in a file manager, allow 
 
 Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from the Start menu.
 
+If Windows version 1.2.9 reports a missing `bitmap_subs.pyd` at startup, run the current EXE from [Downloads](#downloads) directly. The updated installer corrects the startup file list.
+
 </details>
 
 <details>
@@ -95,7 +103,7 @@ Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from t
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.3.0-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.3.1-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -210,6 +218,8 @@ Choose a preferred language in **Settings → Audio**. For example, select Polis
 | Search and download | Also look for a separate audio track if the chosen source lacks one. Availability depends on your configured sources. | Windows, Linux and ArkNchill OS |
 
 Want to watch with subtitles instead? Select **Stop** and choose a source manually to skip the automatic download for that selection. **Search again** restarts the check without leaving the list.
+
+On Windows, Linux and ArkNchill OS, **Find audio** checks the current file and other available sources for the same movie or episode. Selecting another video resumes playback at the same position. If the language is missing, choose **Search for audio online** to check additional providers. Separate audio files may belong to a different cut.
 
 When the preferred audio track plays, subtitles and automatic translation start off. You can turn subtitles back on in the player.
 
