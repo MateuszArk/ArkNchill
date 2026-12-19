@@ -31,10 +31,10 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.2.7](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.7-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.3.0](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.0-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.8](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.8-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.3.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.2](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.2-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -59,7 +59,7 @@ Captured on **ArkNchill for Linux 1.2.9** with the Cinema theme and a sample lib
 
 On Linux, Windows and ArkNchill OS, move up or down the **Settings** list to preview a category. Press **Right** to enter a panel and **Left / Right** to adjust a slider. **Back** or **Esc** closes the current picker, returns from a panel to the category list, or leaves Settings when the list has focus.
 
-Choose **Appearance → Theme → Cinema** for the orange accent. The timer, interface size and drawer transparency are in **Appearance**. Use **Profiles** to switch or edit a profile and **Add-ons** to manage subtitle sources. The GitHub link is under **Check for updates**.
+Choose **Appearance → Theme → Cinema** for the orange accent. The timer, interface size and drawer transparency are in **Appearance**. Use **Profiles** to switch, edit or delete a profile and **Add-ons** to manage catalogs and subtitle sources. The GitHub link is under **Check for updates**.
 
 </details>
 
@@ -103,7 +103,7 @@ If Windows version 1.2.9 reports a missing `bitmap_subs.pyd` at startup, run the
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.3.1-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.3.2-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -180,10 +180,12 @@ Treat these folders as private. Session cookies can grant access to an account.
 
 Open **Local Disk** to play your own files. To browse online, add a catalog and a compatible source you have permission to use. A catalog lists titles and artwork. It does not provide playback on its own.
 
-**Watching a series?** Select **Season 1 ▾** to change seasons. Episodes appear directly below the selector. Press **Down** to reach the first episode. Special episodes appear last in the season list when the catalog provides them. **Back** from playback sources returns to the selected episode.
+**Watching a series?** Select **Season 1 ▾** to change seasons. Episodes appear directly below the selector. Press **Down** to reach the first episode. Special episodes appear last in the season list when the catalog provides them. **Back** from playback sources returns to the selected episode. On Android TV, **Next** appears near the end when another episode is available. With the controls hidden, press **Up** and then **OK** to open its sources.
 
 <details>
 <summary><strong>Connect an add-on from your computer, phone or USB drive</strong></summary>
+
+**Organize your Library.** In **Add-ons**, choose **Reorder** (↕) next to a catalog provider and pick a new position. The order is saved per profile. Once you have another catalog, you can remove the built-in Cinemeta catalog and bring it back with **Restore Cinemeta**. Some add-ons still rely on Cinemeta for title details.
 
 ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each add-on has a manifest URL ending in `/manifest.json`. If an add-on requires configuration, choose your settings on its website first and copy the URL it generates.
 
@@ -243,6 +245,8 @@ On Windows, Linux and ArkNchill OS, use **LB** to show or hide the controls. **R
 </details>
 
 **On a shared device**, create a local profile for each viewer. Each profile keeps its own viewing history and preferences. Add an optional four-digit PIN to restrict access through the profile picker. On desktop and ArkNchill OS, saved browser sessions are also separate for each profile. A profile PIN does not encrypt files on disk.
+
+**Delete a profile** from **Settings → Profiles → Delete profile** on desktop and ArkNchill OS, or **Settings → Delete profile** on Android TV. Confirm the deletion and enter the profile PIN if one is set. This permanently removes the active profile’s settings, lists and history. On TV, sign out of websites separately because WebView cookies may be shared.
 
 ## FAQ
 
