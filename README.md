@@ -34,7 +34,7 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.9-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.3.2](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.2-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Windows x64 | [EXE 1.3.3](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.3-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
 | Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.3](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.3-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
