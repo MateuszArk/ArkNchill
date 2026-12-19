@@ -15,6 +15,8 @@ On Windows, Linux and ArkNchill OS, open **Settings → AI translation** to set 
 
 Select **Test translation** in Contextual mode to compare both versions of a longer sentence. The test uses the installed model. Changing the mode takes effect on the next translation.
 
+The subtitle target can differ from the interface language. If a model is missing when you start a manual translation, the dialog links to **AI translation** settings.
+
 When both models are enabled for the same target language, ArkNchill tries Argos first and falls back to M2M100 if the language pair is unavailable or Argos fails.
 
 **Image subtitles and timing on desktop and ArkNchill OS**
@@ -31,10 +33,10 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.2.8](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.8-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.3.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.2](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.2-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.9-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.3.2](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.3.2-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.3](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.3-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
@@ -59,7 +61,7 @@ Captured on **ArkNchill for Linux 1.2.9** with the Cinema theme and a sample lib
 
 On Linux, Windows and ArkNchill OS, move up or down the **Settings** list to preview a category. Press **Right** to enter a panel and **Left / Right** to adjust a slider. **Back** or **Esc** closes the current picker, returns from a panel to the category list, or leaves Settings when the list has focus.
 
-Choose **Appearance → Theme → Cinema** for the orange accent. The timer, interface size and drawer transparency are in **Appearance**. Use **Profiles** to switch, edit or delete a profile and **Add-ons** to manage catalogs and subtitle sources. The GitHub link is under **Check for updates**.
+Choose **Appearance → Theme → Cinema** for the orange accent. The timer, interface size and drawer transparency are in **Appearance**. Use **Profiles** to switch, edit or delete a profile and **Add-ons** to manage catalogs and subtitle sources. You can align the top navigation bar to the left or right. **Check for updates** links to GitHub and the app and update folders on desktop. On Android TV, **App storage** shows the file paths and links to Android settings.
 
 </details>
 
@@ -103,7 +105,7 @@ If Windows version 1.2.9 reports a missing `bitmap_subs.pyd` at startup, run the
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.3.2-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.3.3-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -185,7 +187,7 @@ Open **Local Disk** to play your own files. To browse online, add a catalog and 
 <details>
 <summary><strong>Connect an add-on from your computer, phone or USB drive</strong></summary>
 
-**Organize your Library.** In **Add-ons**, choose **Reorder** (↕) next to a catalog provider and pick a new position. The order is saved per profile. Once you have another catalog, you can remove the built-in Cinemeta catalog and bring it back with **Restore Cinemeta**. Some add-ons still rely on Cinemeta for title details.
+**Organize your Library.** In **Add-ons**, choose **Reorder** (↕) next to a catalog provider and move it up or down to preview the order. Confirm to save it to the current profile, or press **Back** to cancel. Once you have another catalog, you can remove the built-in Cinemeta catalog and bring it back with **Restore Cinemeta**. Some add-ons still rely on Cinemeta for title details.
 
 ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each add-on has a manifest URL ending in `/manifest.json`. If an add-on requires configuration, choose your settings on its website first and copy the URL it generates.
 
