@@ -11,6 +11,10 @@
 - **Windows, Linux and ArkNchill OS** run Argos or M2M100 translation models on the CPU using CTranslate2.
 - **Android TV and Google TV** use Google ML Kit for on-device translation. The SDK downloads language packs as needed and [sends usage and performance metrics to Google](https://developers.google.com/ml-kit/terms).
 
+On Windows, Linux and ArkNchill OS, open **Settings → AI translation** to set **Translation mode** for Argos and M2M100 separately. **Fast** is the default and translates each subtitle on its own. **Contextual** also translates nearby pairs together. This can help when a sentence spans two subtitles, but it takes more processing time and may delay playback. The original timing stays intact. If the combined text cannot be split reliably, the app keeps the separate translations.
+
+Select **Test translation** in Contextual mode to compare both versions of a longer sentence. The test uses the installed model. Changing the mode takes effect on the next translation.
+
 **Local profiles** keep settings and playback history on the device. You can play local files and translate subtitles without creating an ArkNchill account.
 
 **Network access** is used for model downloads and update checks. Online catalogs, streams and subtitle searches contact the relevant providers. Depending on the feature, those providers may receive search terms, title identifiers or requests for specific files.
@@ -21,16 +25,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.2.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.2.8](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.8-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.2.9-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.2.6](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.2.6-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.2.9](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.2.9-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.3.0](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.3.0-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.3.2](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
 ## Screenshots
 
-**ArkNchill for Linux 1.2.9** · Cinema theme with a sample library. Select any screenshot to view it at full size.
+Captured on **ArkNchill for Linux 1.2.9** with the Cinema theme and a sample library. Select any screenshot to view it at full size.
 
 [![Last Signal in the Library with Resume selected and four recently played titles below](./assets/screenshots/library.png)](./assets/screenshots/library.png)
 
@@ -61,7 +65,7 @@ Choose **Appearance → Theme → Cinema** for the orange accent. The timer, int
 </details>
 
 <details>
-<summary><strong>ArkNchill OS · App 1.3.1</strong></summary>
+<summary><strong>ArkNchill OS · Screenshots from app 1.3.1</strong></summary>
 
 The display picker shows a sample setup with a built-in display and an external 4K screen. Open **Settings → System → Displays** to choose which one to use.
 
@@ -91,7 +95,7 @@ Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from t
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.2.9-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.3.0-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -167,6 +171,8 @@ Treat these folders as private. Session cookies can grant access to an account.
 ## First playback
 
 Open **Local Disk** to play your own files. To browse online, add a catalog and a compatible source you have permission to use. A catalog lists titles and artwork. It does not provide playback on its own.
+
+**Watching a series?** Select **Season 1 ▾** to change seasons. Episodes appear directly below the selector. Press **Down** to reach the first episode. Special episodes appear last in the season list when the catalog provides them. **Back** from playback sources returns to the selected episode.
 
 <details>
 <summary><strong>Connect an add-on from your computer, phone or USB drive</strong></summary>
