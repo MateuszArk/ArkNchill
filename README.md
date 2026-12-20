@@ -33,16 +33,18 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.3.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.3.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.4.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.4.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.4.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.4.6](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.3.6](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.3.6-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.4.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.4.5](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.4.5-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.4.7](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
 **Windows and Linux** · Starting with version 1.3.5, confirm the update once. ArkNchill checks the download, installs it and reopens automatically. Windows replaces the app in its current folder. Linux removes older, unmodified releases managed by the updater after the new version starts. Profiles stay separate. If you are upgrading from an earlier version, follow the installer prompts for this update.
 
-**Windows update recovery** · If you see a PowerShell error mentioning `ChildPath`, reopen ArkNchill and choose **Settings → Check for updates**. Versions 1.4.3 and 1.4.4 use the full installer to reach 1.4.5. You can also download the EXE above and run it manually. Version 1.4.5 checks the file paths for future incremental updates before closing the current window.
+**Windows incremental update** · On version 1.4.5, choose **Settings → Check for updates** to get 1.4.6. Compatible installations can use a 4.2 MiB patch. The ZIP is for the in-app updater only. For a new installation or a manual update, use the EXE above.
+
+If you saw a PowerShell error mentioning `ChildPath`, reopen ArkNchill and check for updates again. Versions through 1.4.4 use the full installer.
 
 ## Screenshots
 
@@ -109,7 +111,7 @@ If Windows version 1.2.9 reports a missing `bitmap_subs.pyd` at startup, run the
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.4.4-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.4.5-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
