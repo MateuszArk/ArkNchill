@@ -33,14 +33,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.3.3](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.3.3-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.4.2](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.2-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.4.2](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.4.2-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.4.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.3.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.3.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.4.3](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.3-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.4.3](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.4.3-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.4.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
 **Windows and Linux** · Starting with version 1.3.5, confirm the update once. ArkNchill checks the download, installs it and reopens automatically. Windows replaces the app in its current folder. Linux removes older, unmodified releases managed by the updater after the new version starts. Profiles stay separate. If you are upgrading from an earlier version, follow the installer prompts for this update.
+
+**Windows incremental updates** · Install 1.4.3 using the full EXE or **Check for updates**. From 1.4.3 onward, compatible releases can prepare just the changed files before ArkNchill closes. The updater checks that the patch matches your installed version and files. If it cannot use the patch, it downloads the full installer. For manual installation, always use the EXE.
 
 ## Screenshots
 
@@ -107,7 +109,7 @@ If Windows version 1.2.9 reports a missing `bitmap_subs.pyd` at startup, run the
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.4.2-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.4.3-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -131,6 +133,8 @@ ArkNchill OS boots directly into the media center on a compatible x86_64 UEFI PC
 
 ## Built-in browser and streaming services
 
+**Bookmarks** appear on the new tab page. Choose **Edit** to reorder them or retry missing icons. For HTTPS bookmarks, ArkNchill can request the icon and the public home page from the site or its www address. It saves icons locally with your profile and shows the first letter of the site name if no icon is available.
+
 <details>
 <summary><strong>Android TV and Google TV · browse with a remote</strong></summary>
 
@@ -142,7 +146,7 @@ Press **Back** to open the menu. From there you can return to the previous page,
 
 ### Windows, Linux and ArkNchill OS
 
-On **Windows, Arch Linux, CachyOS and ArkNchill OS**, open **Streaming services** to use YouTube, Crunchyroll, Netflix, Prime Video or Disney+ through their official websites in the built-in Chromium browser. **Open Browser** starts a separate private session at Google. Each service controls sign-in and playback. Protected video may require Widevine and compatible codecs, and some services restrict playback in embedded browsers.
+On **Windows, Arch Linux, CachyOS and ArkNchill OS**, open **Streaming services** to use YouTube, Crunchyroll, Netflix, Prime Video or Disney+ through their official websites in the built-in Chromium browser. **Open Browser** opens the bookmarks page. You can enter a web address, manage tabs and history, and choose a temporary or remembered browser session. Each service controls sign-in and playback. Protected video may require Widevine and compatible codecs, and some services restrict playback in embedded browsers.
 
 **On a handheld** such as a ROG Ally running Windows or Arch-based Linux, you can search for a title without switching to the desktop or tapping small controls. **On a TV**, you can leave the handheld in its dock and use a gamepad from the couch, even on websites designed for a mouse.
 
