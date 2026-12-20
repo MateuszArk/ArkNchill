@@ -2,7 +2,7 @@
 
 **A media center you can control from the couch.** Browse your local collection and add-on catalogs, pick a soundtrack in your language and translate subtitles with AI. Use a TV remote, gamepad, mouse or keyboard.
 
-[Downloads](#downloads) · [Screenshots](#screenshots) · [ArkNchill OS](#arknchill-os) · [Audio](#audio-matching) · [FAQ](#faq)
+[Downloads](#downloads) · [Screenshots](#screenshots) · [ArkNchill OS](#arknchill-os) · [Browser](#built-in-browser-and-streaming-services) · [Audio](#audio-matching) · [FAQ](#faq)
 
 ## Privacy and on-device translation
 
@@ -40,50 +40,52 @@ Choose your device below. Each platform has its own update channel, so version n
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
-**Windows and Linux** · Starting with version 1.3.5, confirm the update once. ArkNchill checks the download, installs it and reopens automatically. Windows replaces the app in its current folder. Linux removes older, unmodified releases managed by the updater after the new version starts. Profiles stay separate. If you are upgrading from an earlier version, follow the installer prompts for this update.
+**Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows incremental update** · On version 1.4.6, choose **Settings → Check for updates** to get 1.4.7. Compatible installations can use a 4.2 MiB patch. The ZIP is for the in-app updater only. For a new installation or a manual update, use the EXE above.
-
-If you saw a PowerShell error mentioning `ChildPath`, reopen ArkNchill and check for updates again. For this update, versions through 1.4.5 use the full installer.
+**Windows 1.4.6 → 1.4.7** · Compatible installations can download a **4.2 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
-Captured on **ArkNchill for Linux 1.2.9** with the Cinema theme and a sample library. Select any screenshot to view it at full size.
+Captured in **ArkNchill for Linux 1.4.6** and **ArkNchill OS app 1.4.8** using the Cinema theme, a sample profile and demo artwork. Select any image to see it at full size.
 
-[![Last Signal in the Library with Resume selected and four recently played titles below](./assets/screenshots/library.png)](./assets/screenshots/library.png)
+[![Library with Last Signal selected and four recently played titles](./assets/screenshots/library.png)](./assets/screenshots/library.png)
 
-| Streaming services | On-screen keyboard |
+| Player | Streaming services |
 | :---: | :---: |
-| [![Streaming shortcuts with Open Browser selected](./assets/screenshots/streaming.png)](./assets/screenshots/streaming.png) | [![Searching for Last Signal with the on-screen keyboard](./assets/screenshots/search.png)](./assets/screenshots/search.png) |
+| [![Playback controls, timeline and controller hints over a sample frame](./assets/screenshots/player.png)](./assets/screenshots/player.png) | [![Streaming shortcuts with Open Browser selected](./assets/screenshots/streaming.png)](./assets/screenshots/streaming.png) |
+| **On-screen keyboard** | **Appearance** |
+| [![Searching for Last Signal with the on-screen keyboard](./assets/screenshots/search.png)](./assets/screenshots/search.png) | [![Interface size, theme, drawer transparency and timer settings](./assets/screenshots/appearance.png)](./assets/screenshots/appearance.png) |
 
 <details>
 <summary><strong>Audio, subtitle translation and performance</strong></summary>
 
 | Audio matching | Local subtitle translation |
 | :---: | :---: |
-| [![Polish selected as the audio language with Search and download enabled](./assets/screenshots/audio.png)](./assets/screenshots/audio.png) | [![Argos settings with English to Polish translation enabled](./assets/screenshots/ai.png)](./assets/screenshots/ai.png) |
+| [![Polish audio with Search and download selected](./assets/screenshots/audio.png)](./assets/screenshots/audio.png) | [![Argos set to Fast mode with an English to Polish model available to install](./assets/screenshots/ai.png)](./assets/screenshots/ai.png) |
 | **Volume controls** | **Video decoding** |
-| [![Separate sliders for interface sounds and the default player volume](./assets/screenshots/sound.png)](./assets/screenshots/sound.png) | [![GPU acceleration enabled and software decoding override disabled](./assets/screenshots/performance.png)](./assets/screenshots/performance.png) |
-
-On Linux, Windows and ArkNchill OS, move up or down the **Settings** list to preview a category. Press **Right** to enter a panel and **Left / Right** to adjust a slider. **Back** or **Esc** closes the current picker, returns from a panel to the category list, or leaves Settings when the list has focus.
-
-Choose **Appearance → Theme → Cinema** for the orange accent. The timer, interface size and drawer transparency are in **Appearance**. Use **Profiles** to switch, edit or delete a profile and **Add-ons** to manage catalogs and subtitle sources. Choose left, center or right alignment for the top bar. On desktop and ArkNchill OS, use the D-pad or LB/RB to move through categories and shortcuts in the same order in all three layouts. **Check for updates** links to GitHub and the app and update folders on desktop. On Android TV, **App storage** shows the file paths and links to Android settings.
+| [![Separate sliders for interface sounds and default player volume](./assets/screenshots/sound.png)](./assets/screenshots/sound.png) | [![Automatic video quality, GPU acceleration and software decoding settings](./assets/screenshots/performance.png)](./assets/screenshots/performance.png) |
 
 </details>
 
 <details>
-<summary><strong>Local profiles</strong></summary>
+<summary><strong>Profiles and settings navigation</strong></summary>
 
-[![Profile settings with Switch profile and Edit profile](./assets/screenshots/profiles.png)](./assets/screenshots/profiles.png)
+[![Switch, edit or delete the current local profile](./assets/screenshots/profiles.png)](./assets/screenshots/profiles.png)
+
+On Windows, Linux and ArkNchill OS, move up or down the **Settings** list to preview a category. Press **Right** to enter a panel and **Left / Right** to adjust a slider. **Back** or **Esc** closes the current picker, returns to the category list or leaves Settings when the list has focus.
+
+Choose **Appearance → Theme → Cinema** for the orange accent. **Appearance** also controls the timer, interface size, drawer transparency and top bar alignment. **Add-ons** manages catalogs and subtitle sources. **Check for updates** links to GitHub and the app and update folders on desktop. On Android TV, **App storage** shows the file paths and links to Android settings.
 
 </details>
 
 <details>
-<summary><strong>ArkNchill OS · Screenshots from app 1.3.1</strong></summary>
+<summary><strong>ArkNchill OS · System and displays</strong></summary>
 
-The display picker shows a sample setup with a built-in display and an external 4K screen. Open **Settings → System → Displays** to choose which one to use.
+| System settings | Display selection |
+| :---: | :---: |
+| [![Fullscreen lock, hardware, connections, volume and power controls on ArkNchill OS](./assets/screenshots/system.png)](./assets/screenshots/system.png) | [![Automatic external display selection with single screen, mirror and extend options](./assets/screenshots/displays.png)](./assets/screenshots/displays.png) |
 
-[![Automatic selection of an external 4K display with single screen, mirror and extend options](./assets/screenshots/displays.png)](./assets/screenshots/displays.png)
+Open **Settings → System → Displays** to choose a screen. The example uses simulated displays with a built-in 1080p panel and an external 4K monitor.
 
 </details>
 
@@ -101,7 +103,7 @@ Transfer the APK to your TV using a USB drive. Open it in a file manager, allow 
 
 Run the downloaded EXE and follow the installer prompts. Launch ArkNchill from the Start menu.
 
-If Windows version 1.2.9 reports a missing `bitmap_subs.pyd` at startup, run the current EXE from [Downloads](#downloads) directly. The updated installer corrects the startup file list.
+If an older build fails to start or shows a `ChildPath` error, run the current EXE from [Downloads](#downloads). Your profiles are stored separately.
 
 </details>
 
@@ -149,6 +151,12 @@ Press **Back** to open the menu. From there you can return to the previous page,
 ### Windows, Linux and ArkNchill OS
 
 On **Windows, Arch Linux, CachyOS and ArkNchill OS**, open **Streaming services** to use YouTube, Crunchyroll, Netflix, Prime Video or Disney+ through their official websites in the built-in Chromium browser. **Open Browser** opens the bookmarks page. You can enter a web address, manage tabs and history, and choose a temporary or remembered browser session. Each service controls sign-in and playback. Protected video may require Widevine and compatible codecs, and some services restrict playback in embedded browsers.
+
+**Save a page** with the star on the toolbar or **Ctrl+D**. To rearrange two or more bookmarks, open a new tab, choose **Edit**, select a tile, then choose **Move bookmark** and its new position. **Back** cancels the move.
+
+**Browse with a controller** using **LB** to toggle the pointer over the page and toolbar. Move it with the right stick or D-pad and press **A** to click. **RB** switches tabs. Use **F2** on a keyboard to focus the toolbar or **Ctrl+L** to enter an address.
+
+**Choose what to keep.** All browser tabs share one session. Streaming shortcuts use separate sessions. A temporary session discards its site data when you close the browser. Bookmarks and saved history are separate, unencrypted files in your profile. Open **History → Save history on this device** to keep up to 100 eligible addresses. Turning it off deletes the saved history file.
 
 **On a handheld** such as a ROG Ally running Windows or Arch-based Linux, you can search for a title without switching to the desktop or tapping small controls. **On a TV**, you can leave the handheld in its dock and use a gamepad from the couch, even on websites designed for a mouse.
 
