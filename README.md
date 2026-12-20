@@ -34,7 +34,7 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.3.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.3.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.4.4](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.4-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Windows x64 | [EXE 1.4.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
 | Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.4.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.4.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.4.6](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
@@ -42,7 +42,7 @@ Choose your device below. Each platform has its own update channel, so version n
 
 **Windows and Linux** · Starting with version 1.3.5, confirm the update once. ArkNchill checks the download, installs it and reopens automatically. Windows replaces the app in its current folder. Linux removes older, unmodified releases managed by the updater after the new version starts. Profiles stay separate. If you are upgrading from an earlier version, follow the installer prompts for this update.
 
-**Windows incremental updates** · On a compatible 1.4.3 installation, **Check for updates** can install 1.4.4 with a 4.14 MB patch. ArkNchill verifies the installed files and prepares the changes before closing the current window. If the patch cannot be used, the updater downloads the full installer. For manual installation, choose the EXE.
+**Windows update recovery** · If you see a PowerShell error mentioning `ChildPath`, reopen ArkNchill and choose **Settings → Check for updates**. Versions 1.4.3 and 1.4.4 use the full installer to reach 1.4.5. You can also download the EXE above and run it manually. Version 1.4.5 checks the file paths for future incremental updates before closing the current window.
 
 ## Screenshots
 
