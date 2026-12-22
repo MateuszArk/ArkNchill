@@ -68,7 +68,7 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.1-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Windows x64 | [EXE 1.6.2](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.2-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
 | Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
@@ -76,7 +76,7 @@ Choose your device below. Each platform has its own update channel, so version n
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.5.1 → 1.6.1** · Compatible installations can download a **4.47 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.6.1 → 1.6.2** · Compatible installations can download a **4.27 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
