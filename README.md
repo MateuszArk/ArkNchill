@@ -10,7 +10,7 @@
 
 ### Make the Library yours
 
-Open **Add-ons → ArkNchill Catalog**. On desktop and ArkNchill OS, choose **Manage categories**. On Android TV, the category list opens directly.
+On desktop and ArkNchill OS, open **Add-ons → Edit · ArkNchill**. On Android TV, open **Add-ons → ArkNchill Catalog** to see your categories.
 
 1. Choose **Create category**. Pick Anime or Animation, or choose another genre. Give the row a name and select movies, series or both.
 2. Narrow the results by year range and minimum rating. Choose trending or popular titles, then save.
@@ -67,16 +67,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.6.0](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.0-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.5.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.5.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.1-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On Android TV 1.6.0 and later, open **Settings → Updates → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.5.0 → 1.5.1** · Compatible installations can download a **323 KiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.5.1 → 1.6.1** · Compatible installations can download a **4.47 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
@@ -108,7 +108,7 @@ Captured in **ArkNchill for Linux 1.4.6** and **ArkNchill OS app 1.4.8** using t
 
 On Windows, Linux and ArkNchill OS, move up or down the **Settings** list to preview a category. Press **Right** to enter a panel and **Left / Right** to adjust a slider. **Back** or **Esc** closes the current picker, returns to the category list or leaves Settings when the list has focus.
 
-Choose **Appearance → Theme → Cinema** for the orange accent. **Appearance** also controls the timer, interface size, drawer transparency and top bar alignment. **Add-ons** manages catalogs and subtitle sources. **Check for updates** links to GitHub and the app and update folders on desktop. On Android TV, **App storage** shows the file paths and links to Android settings.
+On desktop and ArkNchill OS, open **Settings → Appearance → Layout** to choose **Amber** or **Aurora**. Set the button and focus colors independently, adjust the slideshow interval or switch on snowfall. You can also change the timer, interface size, drawer transparency and top bar alignment. **Add-ons** manages catalogs and subtitle sources. **Check for updates** links to GitHub and the app and update folders on desktop. On Android TV, **App storage** shows the file paths and links to Android settings.
 
 </details>
 
@@ -147,7 +147,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.5.1-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.6.1-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
