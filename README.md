@@ -80,29 +80,49 @@ Choose your device below. Each platform has its own update channel, so version n
 
 ## Screenshots
 
-Captured in **ArkNchill for Linux 1.4.6** and **ArkNchill OS app 1.4.8** using the Cinema theme, a sample profile and demo artwork. Select any image to see it at full size.
+**ArkNchill 1.6.1** · Select any image to open the full 1920 × 1080 capture. The examples use demo profiles, sample artwork and simulated playback, catalog and browser data.
 
-[![Library with Last Signal selected and four recently played titles](./assets/screenshots/library.png)](./assets/screenshots/library.png)
+### Windows and Linux
 
-| Player | Streaming services |
+Both desktop editions share this interface. The screenshots below were captured on Linux.
+
+[![Amber Library with Frieren selected, a Resume button and progress bars on the Continue watching posters](./assets/screenshots/library.png)](./assets/screenshots/library.png)
+
+| Series and episodes | Player |
 | :---: | :---: |
-| [![Playback controls, timeline and controller hints over a sample frame](./assets/screenshots/player.png)](./assets/screenshots/player.png) | [![Streaming shortcuts with Open Browser selected](./assets/screenshots/streaming.png)](./assets/screenshots/streaming.png) |
-| **On-screen keyboard** | **Appearance** |
-| [![Searching for Last Signal with the on-screen keyboard](./assets/screenshots/search.png)](./assets/screenshots/search.png) | [![Interface size, theme, drawer transparency and timer settings](./assets/screenshots/appearance.png)](./assets/screenshots/appearance.png) |
+| [![Series details with a service link, season selector and episode progress](./assets/screenshots/series.png)](./assets/screenshots/series.png) | [![Playback controls with gamepad hints and an English-to-Polish translation in progress](./assets/screenshots/player.png)](./assets/screenshots/player.png) |
+
+| Streaming services | Built-in browser |
+| :---: | :---: |
+| [![Streaming shortcuts with Open Browser selected](./assets/screenshots/streaming.png)](./assets/screenshots/streaming.png) | [![New tab with bookmarks, recently opened sites and session preferences](./assets/screenshots/browser.png)](./assets/screenshots/browser.png) |
 
 <details>
-<summary><strong>Audio, subtitle translation and performance</strong></summary>
+<summary><strong>Layouts, catalogs and search</strong></summary>
 
-| Audio matching | Local subtitle translation |
+| Aurora layout | Appearance |
 | :---: | :---: |
-| [![Polish audio with Search and download selected](./assets/screenshots/audio.png)](./assets/screenshots/audio.png) | [![Argos set to Fast mode with an English to Polish model available to install](./assets/screenshots/ai.png)](./assets/screenshots/ai.png) |
-| **Volume controls** | **Video decoding** |
-| [![Separate sliders for interface sounds and default player volume](./assets/screenshots/sound.png)](./assets/screenshots/sound.png) | [![Automatic video quality, GPU acceleration and software decoding settings](./assets/screenshots/performance.png)](./assets/screenshots/performance.png) |
+| [![Library with landscape cards and a thumbnail selector for featured titles](./assets/screenshots/aurora.png)](./assets/screenshots/aurora.png) | [![Amber layout preview with controls for interface size, button color, focus outline and slideshow](./assets/screenshots/appearance.png)](./assets/screenshots/appearance.png) |
+
+| Add-ons | Custom category |
+| :---: | :---: |
+| [![Installed catalogs and subtitle providers with reorder and remove controls](./assets/screenshots/addons.png)](./assets/screenshots/addons.png) | [![Category editor with filters for genre, year range and rating](./assets/screenshots/catalog.png)](./assets/screenshots/catalog.png) |
+
+| On-screen keyboard | Choose a profile |
+| :---: | :---: |
+| [![Searching for Frieren with the on-screen keyboard](./assets/screenshots/search.png)](./assets/screenshots/search.png) | [![Two local profiles and the Add profile button](./assets/screenshots/picker.png)](./assets/screenshots/picker.png) |
 
 </details>
 
 <details>
-<summary><strong>Profiles and settings navigation</strong></summary>
+<summary><strong>Audio, subtitle translation and profiles</strong></summary>
+
+| Audio matching | Local subtitle translation |
+| :---: | :---: |
+| [![Polish audio with Search and download selected](./assets/screenshots/audio.png)](./assets/screenshots/audio.png) | [![Argos set to Fast mode with an English-to-Polish model available to install](./assets/screenshots/ai.png)](./assets/screenshots/ai.png) |
+
+| Volume controls | Video decoding |
+| :---: | :---: |
+| [![Separate sliders for interface sounds and default player volume](./assets/screenshots/sound.png)](./assets/screenshots/sound.png) | [![Video quality, GPU acceleration and software decoding controls](./assets/screenshots/performance.png)](./assets/screenshots/performance.png) |
 
 [![Switch, edit or delete the current local profile](./assets/screenshots/profiles.png)](./assets/screenshots/profiles.png)
 
@@ -112,16 +132,15 @@ On desktop and ArkNchill OS, open **Settings → Appearance → Layout** to choo
 
 </details>
 
-<details>
-<summary><strong>ArkNchill OS · System and displays</strong></summary>
+### ArkNchill OS
+
+[![ArkNchill OS Library in Aurora with Local media in the navigation bar and gamepad shortcuts](./assets/screenshots/os-library.png)](./assets/screenshots/os-library.png)
 
 | System settings | Display selection |
 | :---: | :---: |
-| [![Fullscreen lock, hardware, connections, volume and power controls on ArkNchill OS](./assets/screenshots/system.png)](./assets/screenshots/system.png) | [![Automatic external display selection with single screen, mirror and extend options](./assets/screenshots/displays.png)](./assets/screenshots/displays.png) |
+| [![Fullscreen lock, hardware, connections, volume and power controls](./assets/screenshots/system.png)](./assets/screenshots/system.png) | [![Automatic selection of an external 4K monitor with single screen, mirror and extend options](./assets/screenshots/displays.png)](./assets/screenshots/displays.png) |
 
-Open **Settings → System → Displays** to choose a screen. The example uses simulated displays with a built-in 1080p panel and an external 4K monitor.
-
-</details>
+Open **Settings → System → Displays** to choose a screen. This example uses a simulated 1080p built-in display and an active external 4K monitor.
 
 ## Installation
 
