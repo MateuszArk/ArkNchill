@@ -2,7 +2,23 @@
 
 **A media center you can control from the couch.** Browse your local collection and add-on catalogs, pick a soundtrack in your language and translate subtitles with AI. Use a TV remote, gamepad, mouse or keyboard.
 
-[Downloads](#downloads) · [Screenshots](#screenshots) · [ArkNchill OS](#arknchill-os) · [Browser](#built-in-browser-and-streaming-services) · [Audio](#audio-matching) · [FAQ](#faq)
+[Downloads](#downloads) · [ArkNchill Catalog](#arknchill-catalog) · [Screenshots](#screenshots) · [ArkNchill OS](#arknchill-os) · [Browser](#built-in-browser-and-streaming-services) · [Audio](#audio-matching) · [FAQ](#faq)
+
+## ArkNchill Catalog
+
+**In development.** ArkNchill Catalog is our built-in discovery interface. It uses public movie and series data from [Trakt](https://trakt.tv/). No personal Trakt account is required. The downloads below still use the previous catalog until each platform receives the update.
+
+The catalog brings trending titles, search, artwork, ratings and episode lists into the Library. Choose a country in your local profile to check regional offers on The Movie Database (TMDB). Where [Wikidata](https://www.wikidata.org/) provides a service identifier, ArkNchill can open the title in the provider’s website. A link does not guarantee local availability, playback support or access with your subscription. The service handles sign-in. Compatible add-ons can supply other playback options.
+
+ArkNchill uses Trakt but is not endorsed or certified by Trakt.
+
+## Catalog privacy
+
+ArkNchill requests public title data and images from Trakt. These requests may include search terms, title identifiers, filters and a language for descriptions. ArkNchill does not sign you in to Trakt or sync your profile, PIN, personal lists or viewing history with Trakt. Requests for individual titles can reveal your interests.
+
+Automatic service lookup sends an IMDb or TMDB identifier to Wikidata. You can turn it off in **Add-ons → ArkNchill Catalog**. Choosing regional offers opens TMDB with the title identifier and your selected country. Opening a service may send it a title identifier or search query. Like other websites, these providers receive your IP address and apply their own privacy policies. See [Trakt](https://trakt.tv/privacy), [Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy) and [TMDB](https://www.themoviedb.org/privacy-policy).
+
+Profile settings are stored on your device. You can change your country in **Edit profile** or delete the profile from **Settings → Profiles**. For questions about the app, [open an issue](https://github.com/MateuszArk/ArkNchill/issues) without including credentials, private links or personal data.
 
 ## Privacy and on-device translation
 
@@ -196,14 +212,14 @@ Treat these folders as private. Session cookies can grant access to an account.
 
 ## First playback
 
-Open **Local Disk** to play your own files. To browse online, add a catalog and a compatible source you have permission to use. A catalog lists titles and artwork. It does not provide playback on its own.
+Open **Local Disk** to play your own files. To browse online, open the Library and choose a title. Use a service or playback source you have permission to access. A catalog lists titles and artwork. It does not provide playback on its own.
 
 **Watching a series?** Select **Season 1 ▾** to change seasons. Episodes appear directly below the selector. Press **Down** to reach the first episode. Special episodes appear last in the season list when the catalog provides them. **Back** from playback sources returns to the selected episode. On Android TV, **Next** appears near the end when another episode is available. With the controls hidden, press **Up** and then **OK** to open its sources.
 
 <details>
 <summary><strong>Connect an add-on from your computer, phone or USB drive</strong></summary>
 
-**Organize your Library.** In **Add-ons**, choose **Reorder** (↕) next to a catalog provider and move it up or down to preview the order. Confirm to save it to the current profile, or press **Back** to cancel. Once you have another catalog, you can remove the built-in Cinemeta catalog and bring it back with **Restore Cinemeta**. Some add-ons still rely on Cinemeta for title details.
+**Organize your Library.** In **Add-ons**, choose **Reorder** (↕) next to a catalog provider and move it up or down to preview the order. Confirm to save it to the current profile, or press **Back** to cancel. Once another catalog is installed, you can remove the built-in catalog and restore it from the same screen.
 
 ArkNchill supports add-ons for catalogs, subtitles, and playback sources. Each add-on has a manifest URL ending in `/manifest.json`. If an add-on requires configuration, choose your settings on its website first and copy the URL it generates.
 
