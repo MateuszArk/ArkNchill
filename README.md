@@ -1,14 +1,30 @@
 ![ArkNchill](./assets/arknchill.svg)
 
-**A media center you can control from the couch.** Browse your local collection and add-on catalogs, pick a soundtrack in your language and translate subtitles with AI. Use a TV remote, gamepad, mouse or keyboard.
+**A media center you can control from the couch.** Browse local files, the built-in ArkNchill Catalog and optional add-on catalogs, pick a soundtrack in your language and translate subtitles with AI. Use a TV remote, gamepad, mouse or keyboard.
 
 [Downloads](#downloads) · [ArkNchill Catalog](#arknchill-catalog) · [Screenshots](#screenshots) · [ArkNchill OS](#arknchill-os) · [Browser](#built-in-browser-and-streaming-services) · [Audio](#audio-matching) · [FAQ](#faq)
 
 ## ArkNchill Catalog
 
-**In development.** ArkNchill Catalog is our built-in discovery interface. It uses public movie and series data from [Trakt](https://trakt.tv/). No personal Trakt account is required. The downloads below still use the previous catalog until each platform receives the update.
+**Built into ArkNchill 1.5.0 on all four platforms.** Open **Library** to browse trending movies and series, search for a title or explore its seasons and episodes. ArkNchill builds these views using public data from [Trakt](https://trakt.tv/). You can use them without a Trakt account, an API key of your own or an extra add-on.
 
-The catalog brings trending titles, search, artwork, ratings and episode lists into the Library. Choose a country in your local profile to check regional offers on The Movie Database (TMDB). Where [Wikidata](https://www.wikidata.org/) provides a service identifier, ArkNchill can open the title in the provider’s website. A link does not guarantee local availability, playback support or access with your subscription. The service handles sign-in. Compatible add-ons can supply other playback options.
+### Make the Library yours
+
+Open **Add-ons → ArkNchill Catalog**. On desktop and ArkNchill OS, choose **Manage categories**. On Android TV, the category list opens directly.
+
+1. Choose **Create category**. Pick Anime or Animation, or choose another genre. Give the row a name and select movies, series or both.
+2. Narrow the results by year range and minimum rating. Choose trending or popular titles, then save.
+3. Move the row into place. For example, put Anime between trending movies and trending series. Use the reorder arrows on desktop or select a position with your TV remote.
+
+Each local profile keeps its own rows and order. You can edit, hide or delete custom rows. Reordering add-on providers is a separate setting.
+
+### Find a place to watch
+
+- **Choose a country** when you create a profile. After an update, existing profiles without a country get a prompt after any PIN check. You can decide later or change it in **Edit profile**. Your interface language does not set your country.
+- **Check regional offers** using the TMDB link on supported titles. It opens the title’s watch page for the selected country in the built-in browser.
+- **Open a title** directly when [Wikidata](https://www.wikidata.org/) supplies a matching service identifier. Otherwise, use the service search menu for Disney+, HBO Max, Netflix, Prime Video, Apple TV, Crunchyroll or YouTube. Compatible add-ons can supply other playback sources.
+
+A direct link identifies a title. Availability depends on your country and subscription. The service handles sign-in and may restrict playback in embedded browsers.
 
 ArkNchill uses Trakt but is not endorsed or certified by Trakt.
 
@@ -49,16 +65,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.3.7](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.3.7-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.4.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.4.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.4.6](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.4.6-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.4.8](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.5.0-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.5.0-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.5.0-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.4.6 → 1.4.7** · Compatible installations can download a **4.2 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.4.7 → 1.5.0** · Compatible installations can download a **4.3 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
@@ -129,7 +145,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.4.6-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.5.0-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
