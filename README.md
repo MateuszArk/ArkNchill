@@ -6,7 +6,7 @@
 
 ## ArkNchill Catalog
 
-**Built into ArkNchill 1.5.0 on all four platforms.** Open **Library** to browse trending movies and series, search for a title or explore its seasons and episodes. ArkNchill builds these views using public data from [Trakt](https://trakt.tv/). You can use them without a Trakt account, an API key of your own or an extra add-on.
+**Built into ArkNchill on all four platforms since 1.5.0.** Open **Library** to browse trending movies and series, search for a title or explore its seasons and episodes. ArkNchill builds these views using public data from [Trakt](https://trakt.tv/). You can use them without a Trakt account, an API key of your own or an extra add-on.
 
 ### Make the Library yours
 
@@ -49,6 +49,8 @@ Select **Test translation** in Contextual mode to compare both versions of a lon
 
 The subtitle target can differ from the interface language. If a model is missing when you start a manual translation, the dialog links to **AI translation** settings.
 
+Animated signs sometimes repeat the same text on every frame or use separate layers for outlines and shadows. ArkNchill merges these repeated entries before translating them. On Windows, Linux and ArkNchill OS, **Auto** uses up to four CPU threads for translation. A manually selected thread count takes precedence.
+
 When both models are enabled for the same target language, ArkNchill tries Argos first and falls back to M2M100 if the language pair is unavailable or Argos fails.
 
 **Image subtitles and timing on desktop and ArkNchill OS**
@@ -65,16 +67,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.5.0-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.5.0-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.5.0-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.5.0](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.5.1-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.5.1-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.5.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.5.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On ArkNchill OS this updates the app without reinstalling the system. If your installation predates separate update channels, install the current package for your platform once. The OS guide covers older OS installations.
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.4.7 → 1.5.0** · Compatible installations can download a **4.3 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.5.0 → 1.5.1** · Compatible installations can download a **323 KiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
@@ -145,7 +147,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.5.0-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.5.1-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
