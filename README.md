@@ -20,6 +20,7 @@ Each local profile keeps its own rows and order. You can edit, hide or delete cu
 
 ### Find a place to watch
 
+- **Search in another language** using the original title or a translation listed by Trakt. For example, try *Game of Thrones*, *Gra o tron*, *Игра престолов* or *Juego de tronos* without changing your profile country.
 - **Choose a country** when you create a profile. After an update, existing profiles without a country get a prompt after any PIN check. You can decide later or change it in **Edit profile**. Your interface language does not set your country.
 - **Check regional offers** using the TMDB link on supported titles. It opens the title’s watch page for the selected country in the built-in browser.
 - **Open a title** directly when [Wikidata](https://www.wikidata.org/) supplies a matching service identifier. Otherwise, use the service search menu for Disney+, HBO Max, Netflix, Prime Video, Apple TV, Crunchyroll or YouTube. Compatible add-ons can supply other playback sources.
@@ -67,16 +68,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.1-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.6.2](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.2-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.1-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.1](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.6.2](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.2-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.6.3](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.3-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.2](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.2-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.2](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On Android TV 1.6.0 and later, open **Settings → Updates → Check for updates**. On ArkNchill OS 0.8 this updates the app without reinstalling the system. If your Windows, Linux or Android TV installation predates separate update channels, install the current package for your platform once.
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.6.1 → 1.6.2** · Compatible installations can download a **4.27 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.6.2 → 1.6.3** · Compatible installations can download a **4.27 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
@@ -166,7 +167,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.6.1-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.6.2-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
