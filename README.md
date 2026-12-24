@@ -46,7 +46,7 @@ Profile settings are stored on your device. You can change your country in **Edi
 - **Windows, Linux and ArkNchill OS** run Argos or M2M100 translation models on the CPU using CTranslate2.
 - **Android TV and Google TV** use Google ML Kit for on-device translation. The SDK downloads language packs as needed and [sends usage and performance metrics to Google](https://developers.google.com/ml-kit/terms).
 
-On Windows, Linux and ArkNchill OS, open **Settings → AI translation** to set **Translation mode** for Argos and M2M100 separately. **Fast** is the default and translates each subtitle on its own. **Contextual** also translates nearby pairs together. This can help when a sentence spans two subtitles, but it takes more processing time and may delay playback. The original timing stays intact. If the combined text cannot be split reliably, the app keeps the separate translations.
+On Windows, Linux and ArkNchill OS, open **Settings → AI translation** to set **Translation mode** for Argos and M2M100 separately. **Fast** is the default and translates each subtitle on its own. **Contextual** tries pairs of adjacent cues. **Extended** considers up to four cues and falls back to shorter groups if it cannot reliably align the result. More context can help with sentences split across subtitles and may delay playback. The original timing stays intact. If the combined text cannot be split reliably, the app keeps the separate translations.
 
 Select **Test translation** in Contextual mode to compare both versions of a longer sentence. The test uses the installed model. Changing the mode takes effect on the next translation.
 
@@ -70,16 +70,16 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.6.3](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.3-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.4-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.3](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.3-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.6.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On Android TV 1.6.0 and later, open **Settings → Updates → Check for updates**. On ArkNchill OS 0.8 this updates the app without reinstalling the system. If your Windows, Linux or Android TV installation predates separate update channels, install the current package for your platform once.
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.6.3 → 1.6.4** · Compatible installations can download a **4.36 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.6.4 → 1.6.5** · Compatible installations can download a **4.46 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
@@ -169,7 +169,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.6.3-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.6.4-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -307,14 +307,16 @@ On Android TV, open **Settings** and highlight **Interface volume** or **Player 
 
 On Android TV, **R1** and **L1** cycle through the TV tabs in both directions. From Settings, **R1** returns to Library.
 
-**From the couch**, browse with the D-pad and enter titles on the on-screen keyboard. On Windows, Linux and ArkNchill OS, adjust the size of the interface and keyboard under **Settings → Appearance**. Controller prompts adapt to recognized Xbox, PlayStation and Switch controllers. Android TV keeps the player free of gamepad hints so you can use the remote without extra icons.
+**From the couch**, browse with the D-pad and enter titles on the on-screen keyboard. On Windows, Linux and ArkNchill OS, adjust the size of the interface and keyboard under **Settings → Appearance**. Controller prompts adapt to recognized Xbox, PlayStation and Switch controllers. On Android TV, the remote can reach every subtitle timing action, including **OK**, in one scrollable list.
 
 <details>
 <summary><strong>Control the player with a gamepad</strong></summary>
 
 Press **Up** on the D-pad to focus the timeline, **Left / Right** to seek in five-second steps and **Down** to return to the buttons.
 
-On Windows, Linux and ArkNchill OS, use **LB** to show or hide the controls. **RB** starts the next episode when the button appears. **X** opens subtitle sync on Xbox. Subtitle and translation notices stay above the controls. Active percentage updates remain visible until completion. Results, errors and notices without a percentage disappear after 15 seconds. The bar under the message shows the time remaining.
+On Windows, Linux and ArkNchill OS, use **LB** to show or hide the controls. **RB** starts the next episode when the button appears. **X** opens subtitle timing on Xbox. Press **X** again to match a spoken line. Use **Left / Right** to adjust the timing. Press **Down** to select **Match a line**, **Right** for **Done** and **Up** to return to the slider. Press **A** to confirm.
+
+Audio and subtitle lists open over the video. For translation, select the sparkle button next to a track. The letters on the button show the target language. Subtitle and translation notices stay above the controls. Active percentage updates remain visible until completion. Results, errors and notices without a percentage disappear after 15 seconds. The bar under the message shows the time remaining.
 
 </details>
 
