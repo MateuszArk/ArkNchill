@@ -48,7 +48,11 @@ Profile settings are stored on your device. You can change your country in **Edi
 
 On Windows, Linux and ArkNchill OS, open **Settings → AI translation** to set **Translation mode** for Argos and M2M100 separately. **Fast** is the default and translates each subtitle on its own. **Contextual** tries pairs of adjacent cues. **Extended** considers up to four cues and falls back to shorter groups if it cannot reliably align the result. More context can help with sentences split across subtitles and may delay playback. The original timing stays intact. If the combined text cannot be split reliably, the app keeps the separate translations.
 
-Select **Test translation** in Contextual mode to compare both versions of a longer sentence. The test uses the installed model. Changing the mode takes effect on the next translation.
+On Android TV, open **Settings → Playback → AI-translated subtitles → Translation mode**. **Fast** translates lines separately. **Contextual** can join fragments of one sentence across two subtitles. **Extended** uses speaker labels and checks difficult lines again within a fixed budget. Android devices flagged as low on memory default to Fast. Others default to Contextual. All three modes use ML Kit and store the selection per profile.
+
+The source language and available speaker labels affect how well ArkNchill can distinguish who is speaking and who is being addressed. Some dialogue leaves this ambiguous.
+
+On desktop and ArkNchill OS, select **Test translation** in Contextual mode to compare both versions of a longer sentence. The test uses the installed model. Changing the mode takes effect on the next translation.
 
 The subtitle target can differ from the interface language. If a model is missing when you start a manual translation, the dialog links to **AI translation** settings.
 
@@ -70,16 +74,18 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.6.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.6.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.6.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.5](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.5-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On Android TV 1.6.0 and later, open **Settings → Updates → Check for updates**. On ArkNchill OS 0.8 this updates the app without reinstalling the system. If your Windows, Linux or Android TV installation predates separate update channels, install the current package for your platform once.
 
+**Startup checks** · Starting with Windows 1.6.6 and Linux, Android TV and OS app 1.6.5, ArkNchill checks its own GitHub channel a few seconds after launch. A new version appears in the lower-right corner outside playback. Choose **Update** to download it or **Remind me later** to postpone for 24 hours. You can turn off startup checks in Settings. Manual checks remain available. Android asks you to confirm installation.
+
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.6.4 → 1.6.5** · Compatible installations can download a **4.46 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
+**Windows 1.6.5 → 1.6.6** · Compatible installations can download a **4.57 MiB** patch. ArkNchill checks the installed files and prepares the patch while the current window is still open. Earlier versions and incompatible installations use the full installer. For a manual installation, download the **EXE**. The ZIP is only for the in-app updater.
 
 ## Screenshots
 
@@ -169,7 +175,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.6.4-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.6.5-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
