@@ -74,10 +74,10 @@ Choose your device below. Each platform has its own update channel, so version n
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Android TV or Google TV · Android 8 or later | [APK 1.6.7](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.7-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.6.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.7](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.7-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.7](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.6.9](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.6.9-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.6.9](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.6.9-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.6.9](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.6.9-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.6.9](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On Android TV 1.6.0 and later, open **Settings → Updates → Check for updates**. On ArkNchill OS 0.8 this updates the app without reinstalling the system. If your Windows, Linux or Android TV installation predates separate update channels, install the current package for your platform once.
 
@@ -85,7 +85,7 @@ Choose your device below. Each platform has its own update channel, so version n
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.6.7** uses the full EXE for both manual and in-app updates because the startup animation files have changed. Your profiles stay in place.
+**Windows 1.6.9** · The in-app updater can use a 4.46 MiB patch on compatible installations of 1.6.7. Other versions use the full installer. For a manual installation, download the EXE above.
 
 ## Screenshots
 
@@ -175,7 +175,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.6.7-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.6.9-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -262,7 +262,7 @@ Open **Local Disk** to play your own files. To browse online, open the Library a
 
 **Watching a series?** Select **Season 1 ▾** to change seasons. Episodes appear directly below the selector. Press **Down** to reach the first episode. Special episodes appear last in the season list when the catalog provides them. **Back** from playback sources returns to the selected episode. On Android TV, **Next** appears near the end when another episode is available. With the controls hidden, press **Up** and then **OK** to open its sources.
 
-**Switch episodes during playback on Windows and Linux** with the stacked cards in the top-right corner. The panel opens on the current season and highlights the playing episode. Select another season at the top or pick an episode to see sources, versions and audio search progress. On a gamepad, press **Up** from the timeline and **A** to open the list. Press **Left** and **A** to select a season.
+**Switch episodes during playback** on Windows, Linux, ArkNchill OS and Android TV with the stacked cards in the top-right corner. The panel opens on the current season and highlights the playing episode. Select another season at the top or pick an episode to see sources, versions and audio search progress. On desktop and ArkNchill OS, press **Up** from the timeline and **A** to open the list. Press **Left** and **A** to select a season.
 
 <details>
 <summary><strong>Connect an add-on from your computer, phone or USB drive</strong></summary>
@@ -303,7 +303,12 @@ Choose a preferred language in **Settings → Audio**. For example, select Polis
 
 Want to watch with subtitles instead? Select **Stop** and choose a source manually to skip the automatic download for that selection. **Search again** restarts the check without leaving the list.
 
-On Windows, Linux and ArkNchill OS, **Find audio** checks the current file and other available sources for the same movie or episode. Selecting another video resumes playback at the same position. If the language is missing, choose **Search for audio online** to check additional providers. Separate audio files may belong to a different cut.
+**Keep your picture and change the soundtrack.** For example, start the 4K version of an episode, then choose a Polish track from a 720p version. Choosing a different version in the episode list still changes the whole video.
+
+- **Windows, Linux and ArkNchill OS** · Open **Audio → Find audio** and select a track for the same movie or episode. ArkNchill extracts the track and keeps your video and playback position. Use **Search for audio online** to check additional providers. If the timing differs, adjust the audio delay in the player.
+- **Android TV** · For seekable, on-demand titles from the catalog, open **Audio → Audio from another source**. You can use this option even when automatic audio search is off. Choose **Restore original audio** to switch back. If the other track cannot be used or its duration differs too much, the player restores the original audio.
+
+When a file contains both audio and video, changing the soundtrack can still require transferring most of that file. Two cuts of the same length can have different dialogue timing.
 
 When the preferred audio track plays, subtitles and automatic translation start off. You can turn subtitles back on in the player.
 
