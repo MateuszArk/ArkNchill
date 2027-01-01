@@ -75,9 +75,9 @@ Choose your device below. Each platform has its own update channel, so version n
 | Platform | Download | Release notes |
 | --- | --- | --- |
 | Android TV or Google TV · Android 8 or later | [APK 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.3-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
-| Windows x64 | [EXE 1.7.2](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.2-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.2](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.2-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.7.2](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
+| Windows x64 | [EXE 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.3-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.3-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| ArkNchill OS · x86_64 UEFI | [ISO 0.8 and setup guide](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) | [OS app 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) |
 
 **Already installed?** Open **Settings → Check for updates**. On Android TV 1.6.0 and later, open **Settings → Updates → Check for updates**. On ArkNchill OS 0.8 this updates the app without reinstalling the system. If your Windows, Linux or Android TV installation predates separate update channels, install the current package for your platform once.
 
@@ -85,7 +85,7 @@ Choose your device below. Each platform has its own update channel, so version n
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.7.2** · The in-app updater can use a 4.63 MiB patch on compatible installations of 1.7.1. Other versions use the full installer. For a manual installation, download the EXE above.
+**Windows 1.7.3** · The in-app updater can use a 4.55 MiB patch on compatible installations of 1.7.2. Other versions use the full installer. For a manual installation, download the EXE above.
 
 ## Screenshots
 
@@ -175,7 +175,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.7.2-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.7.3-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
