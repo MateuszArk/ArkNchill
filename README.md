@@ -10,9 +10,9 @@ Install the app on your existing device. ArkNchill is free to download. You supp
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Windows x64 | [EXE 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.3-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.3-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| Android TV or Google TV · Android 8 or later | [APK 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.3-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.4-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 
 **Already installed?** Open **Settings → Check for updates** or, on Android TV, **Settings → Updates → Check for updates**. Each platform has its own update channel. GitHub’s **Latest** label highlights only one of them.
 
@@ -23,7 +23,7 @@ ArkNchill checks its platform’s GitHub channel a few seconds after launch. A p
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.7.3** · The in-app updater can use a 4.55 MiB patch on compatible installations of 1.7.2. Other versions use the full installer. For a manual installation, download the EXE above.
+**Windows 1.7.4** · The in-app updater can use a 4.71 MiB patch on compatible installations of 1.7.3. Other versions use the full installer. For a manual installation, download the EXE above.
 
 ArkNchill added startup checks in version 1.6.6 for Windows and 1.6.5 for Linux and Android TV. If your installation predates separate update channels, install the current package for your platform once.
 
@@ -99,7 +99,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.7.3-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.7.4-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -112,7 +112,11 @@ Run the installer as your regular desktop user. If dependencies are missing, the
 
 Open **Local Disk** to play your own files. To browse online, open the Library and choose a title. Use a service or playback source you have permission to access. A catalog lists titles and artwork. It does not provide playback on its own.
 
-**Watching a series?** Select **Season 1 ▾** to change seasons. Episodes appear directly below the selector. Press **Down** to reach the first episode. Special episodes appear last in the season list when the catalog provides them. **Back** from playback sources returns to the selected episode. On Android TV, **Next** appears near the end when another episode is available. With the controls hidden, press **Up** and then **OK** to open its sources.
+**Watching a series?** Open the poster to see the episode list. ArkNchill highlights the furthest episode you’ve watched. Use the season selector to change seasons and the eye button to mark an episode as watched. Specials appear last when the catalog provides them. Select an episode to see sources, then choose one to play. **Back** from sources returns to the selected episode.
+
+**Series preferences** are beside the season selector. Set audio, subtitles, AI translation and video quality for just that series in your profile. Reset them there to use your profile defaults again.
+
+ArkNchill can prepare sources in the background. You can turn this off in **Settings → Performance**. On Android TV, **Next** appears near the end when another episode is available. With the controls hidden, press **Up** and then **OK** to open its sources.
 
 **Switch episodes during playback** on Windows, Linux and Android TV with the stacked cards in the top-right corner. The panel opens on the current season and highlights the playing episode. Select another season at the top or pick an episode to see sources, versions and audio search progress. On desktop, press **Up** from the timeline and **A** to open the list. Press **Left** and **A** to select a season.
 
@@ -179,6 +183,8 @@ Choose a preferred language in **Settings → Audio**. For example, select Polis
 | Off | Skip automatic audio checks and downloads. | All platforms |
 | Search only | Check available streams for matching tracks and prefer the selected language during playback. | All platforms |
 | Search and stream · Search and download | Look for a separate soundtrack if the selected source lacks your language. Your **External audio** setting determines which mode appears. | Windows and Linux |
+
+**Find subtitles** can run alongside **Find audio**. Look above the full list for a match in your preferred subtitle language and, when available, an English track for AI translation. Use the menu beside **Find audio** to turn audio search off or back on for that title in your profile.
 
 Want to watch with subtitles instead? Select **Stop** and choose a source manually to skip the external audio check for that selection. **Search again** restarts the check without leaving the list.
 
@@ -362,7 +368,7 @@ Windows, Linux and Android TV update independently. Use the update check on your
 
 **Optional edition for a dedicated media PC.** This separate system boots straight into ArkNchill on an x86_64 UEFI computer. You can use all three apps above without installing it.
 
-[ISO 0.8, USB setup and app update 1.7.3](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installing the system erases the selected drive.** Back it up first.
+[ISO 0.8, USB setup and app update 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installing the system erases the selected drive.** Back it up first.
 
 <details>
 <summary><strong>Live mode, displays, controls and system updates</strong></summary>
