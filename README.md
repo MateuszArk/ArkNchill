@@ -10,9 +10,9 @@ Install the app on your existing device. ArkNchill is free to download. You supp
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Windows x64 | [EXE 1.7.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.6](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.6-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| Android TV or Google TV · Android 8 or later | [APK 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.7.7](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.7-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.7](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.7-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.7.7](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.7-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 
 **Already installed?** Open **Settings → Check for updates** or, on Android TV, **Settings → Updates → Check for updates**. Each platform has its own update channel. GitHub’s **Latest** label highlights only one of them.
 
@@ -23,7 +23,7 @@ ArkNchill checks its platform’s GitHub channel a few seconds after launch. A p
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.7.6** · The in-app updater can use a 4.91 MiB patch on compatible installations of 1.7.5. Other versions use the full installer. For a manual installation, download the EXE above.
+**Windows 1.7.7** · The in-app updater can use a 4.91 MiB patch on compatible installations of **1.7.6**. Other versions use the full installer. For a manual installation, download the EXE above.
 
 ArkNchill added startup checks in version 1.6.6 for Windows and 1.6.5 for Linux and Android TV. If your installation predates separate update channels, install the current package for your platform once.
 
@@ -99,7 +99,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.7.6-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.7.7-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -198,10 +198,12 @@ Want to watch with subtitles instead? Select **Stop** and choose a source manual
 
 **Keep your picture and change the soundtrack.** For example, start the 4K version of an episode, then choose a Polish track from a 720p version. Choosing a different version in the episode list still changes the whole video.
 
-- **Windows and Linux** · Open **Audio → Find audio** and select a track for the same movie or episode. The track streams by default. To download it before playback, change **External audio** from **Streaming** to **Download** in the player or under **Settings → Audio**. Use **Search for audio online** to check additional providers. If the timing differs, adjust the audio delay in the player.
-- **Android TV** · For seekable, on-demand titles from the catalog, open **Audio → Audio from another source**. Choose **Stream** (default) or **Download** above the list. Downloads store only the selected audio for the current player session, up to 512 MiB per track. You can use this option even when automatic audio search is off. Choose **Restore original audio** to switch back. If the other track cannot be used or its duration differs too much, the player restores the original audio.
+- **Windows, Linux and ArkNchill OS** · Open **Audio → Find audio** and select a track for the same movie or episode. The track streams by default. To download it before playback, change **External audio** from **Streaming** to **Download** in the player or under **Settings → Audio**. Use **Search for audio online** to check additional providers. If the timing differs, adjust the audio delay in the player.
+- **Android TV** · For seekable, on-demand titles from the catalog, open **Audio → Audio from another source**. Choose **Stream** (default) or **Download** above the list. Downloads store only the selected audio for the current player session, up to 512 MiB per track. You can use this option even when automatic audio search is off. Choose **Restore original audio** to switch back. Tracks in your preferred language appear first as results arrive.
 
-Your profile remembers the choice between streaming and downloading. Streaming starts after buffering on supported sources. On Windows and Linux, the second source must support seeking by HTTP byte range. If a file contains both audio and video, listening to the whole track can still transfer most of that file. Two cuts of the same length can have different dialogue timing.
+**Automatic timing** · After you select an external track, ArkNchill compares short audio samples on your device. Shared sounds can help align different languages, even when the runtimes differ. If the match is uncertain, you can adjust the delay, use the audio as it is or return to the original track. A single delay may need adjusting again after a scene added to just one version.
+
+Your profile remembers the choice between streaming and downloading. Streaming starts after buffering on supported sources. On Windows, Linux and ArkNchill OS, the second source must support seeking by HTTP byte range. If a file contains both audio and video, listening to the whole track can still transfer most of that file. Two cuts of the same length can have different dialogue timing.
 
 When the preferred audio track plays, subtitles and automatic translation start off. You can turn subtitles back on in the player.
 
@@ -382,7 +384,7 @@ Windows, Linux and Android TV update independently. Use the update check on your
 
 **Optional edition for a dedicated media PC.** This separate system boots straight into ArkNchill on an x86_64 UEFI computer. You can use all three apps above without installing it.
 
-[ISO 0.8, USB setup and app update 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installing the system erases the selected drive.** Back it up first.
+[ISO 0.8, USB setup and app update 1.7.7](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installing the system erases the selected drive.** Back it up first.
 
 <details>
 <summary><strong>Live mode, displays, controls and system updates</strong></summary>
