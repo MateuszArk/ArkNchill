@@ -10,8 +10,8 @@ Install the app on your existing device. ArkNchill is free to download. You supp
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Windows x64 | [EXE 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.5-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| Windows x64 | [EXE 1.7.6](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.6-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.6](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.6-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
 | Android TV or Google TV · Android 8 or later | [APK 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 
 **Already installed?** Open **Settings → Check for updates** or, on Android TV, **Settings → Updates → Check for updates**. Each platform has its own update channel. GitHub’s **Latest** label highlights only one of them.
@@ -23,7 +23,7 @@ ArkNchill checks its platform’s GitHub channel a few seconds after launch. A p
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.7.5** · The in-app updater can use a 4.51 MiB patch on compatible installations of 1.7.4. Other versions use the full installer. For a manual installation, download the EXE above.
+**Windows 1.7.6** · The in-app updater can use a 4.91 MiB patch on compatible installations of 1.7.5. Other versions use the full installer. For a manual installation, download the EXE above.
 
 ArkNchill added startup checks in version 1.6.6 for Windows and 1.6.5 for Linux and Android TV. If your installation predates separate update channels, install the current package for your platform once.
 
@@ -99,7 +99,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.7.5-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.7.6-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -107,6 +107,14 @@ bash install.sh
 Run the installer as your regular desktop user. If dependencies are missing, the installer may offer to update the system and install packages through pacman. Review the proposed changes before confirming.
 
 </details>
+
+### Add ArkNchill to Steam on Windows and Linux
+
+1. Exit Steam completely using **Steam → Exit**.
+2. In ArkNchill, open **Settings → Appearance → Add to Steam** below **Custom theme**. Choose **Add shortcut** and select an account if prompted.
+3. Reopen Steam and search your library for **ArkNchill**.
+
+ArkNchill adds the poster, wide tile, background, logo and icon automatically. It preserves custom artwork and reuses an existing shortcut. To export the graphics separately, choose **Save artwork**. On Linux, automatic setup requires native Steam. Steam Flatpak users can export the graphics and apply them manually.
 
 ## First playback
 
