@@ -10,20 +10,20 @@ Install the app on your existing device. ArkNchill is free to download. You supp
 
 | Platform | Download | Release notes |
 | --- | --- | --- |
-| Windows x64 | [EXE 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.4-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
-| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.4-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
-| Android TV or Google TV · Android 8 or later | [APK 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.4-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
+| Windows x64 | [EXE 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/windows-app/ArkNchill-1.7.5-Windows-x64.exe) | [Windows updates](https://github.com/MateuszArk/ArkNchill/releases/tag/windows-app) |
+| Arch Linux or CachyOS · x86_64 · Python 3.14 | [TAR.GZ 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/linux-app/ArkNchill-1.7.5-Linux-x86_64.tar.gz) | [Linux updates](https://github.com/MateuszArk/ArkNchill/releases/tag/linux-app) |
+| Android TV or Google TV · Android 8 or later | [APK 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/download/android-tv/ArkNchill-1.7.5-Android-TV.apk) | [Android TV updates](https://github.com/MateuszArk/ArkNchill/releases/tag/android-tv) |
 
 **Already installed?** Open **Settings → Check for updates** or, on Android TV, **Settings → Updates → Check for updates**. Each platform has its own update channel. GitHub’s **Latest** label highlights only one of them.
 
 <details>
 <summary><strong>Automatic checks and smaller Windows updates</strong></summary>
 
-ArkNchill checks its platform’s GitHub channel a few seconds after launch. A prompt appears outside playback. Choose **Update** to download the new version or **Remind me later** to postpone for 24 hours. You can turn off startup checks in Settings and still check manually. Android asks you to confirm installation.
+ArkNchill checks its platform’s GitHub channel a few seconds after launch. A prompt appears outside playback. Choose **Update** to download the new version or **Remind me later** to dismiss the prompt until your next launch. If the first check fails, ArkNchill tries again once after 30 seconds. You can turn off startup checks in Settings and still check manually. Android asks you to confirm installation.
 
 **Windows and Linux** · Confirm **Download and install** once. ArkNchill verifies the download and reopens automatically. Profiles stay separate. Linux removes older, unmodified versions managed by the updater after the new version starts.
 
-**Windows 1.7.4** · The in-app updater can use a 4.71 MiB patch on compatible installations of 1.7.3. Other versions use the full installer. For a manual installation, download the EXE above.
+**Windows 1.7.5** · The in-app updater can use a 4.51 MiB patch on compatible installations of 1.7.4. Other versions use the full installer. For a manual installation, download the EXE above.
 
 ArkNchill added startup checks in version 1.6.6 for Windows and 1.6.5 for Linux and Android TV. If your installation predates separate update channels, install the current package for your platform once.
 
@@ -99,7 +99,7 @@ If an older build fails to start or shows a `ChildPath` error, run the current E
 Open a terminal in the folder containing the downloaded archive and run these commands in order.
 
 ```bash
-tar -xzf ArkNchill-1.7.4-Linux-x86_64.tar.gz
+tar -xzf ArkNchill-1.7.5-Linux-x86_64.tar.gz
 cd ArkNchill
 bash install.sh
 ```
@@ -228,14 +228,18 @@ For supported image tracks such as Blu-ray PGS, local OCR requires Tesseract and
 
 ## Built-in browser and streaming services
 
+**Page zoom and video** · In **Open Browser**, adjust each tab from 50% to 200% and reset it to 100%. If a site has no full-screen control, try the video button on the toolbar while the player is visible. Some embedded players and custom on-screen controls may be incompatible.
+
 **Bookmarks** appear on the new tab page. Choose **Edit** to reorder them or retry missing and damaged icons. The browser can use a site's icon after a redirect between its main address and the `www` version without changing the saved link. For HTTPS bookmarks, ArkNchill can request the icon and the public home page from the site or its www address. It saves icons locally with your profile and shows the first letter of the site name if no icon is available.
 
 <details>
 <summary><strong>Android TV and Google TV · browse with a remote</strong></summary>
 
-Choose **Open Browser** in Streaming services. Move the dot with the D-pad and press **OK** to click. Keep moving past the top or bottom edge to scroll. Hold **OK** over a link or text to copy it.
+Choose **Open Browser** in Streaming services. Move the dot with the D-pad and press **OK** to click. Keep moving past the top or bottom edge to scroll. Hold **OK** over a link or text to copy it. Move up at the top edge to reach the toolbar. Select the percentage to change the zoom. Press **Back** to exit full-screen video.
 
-Press **Back** to open the menu. From there you can return to the previous page, search, paste, manage up to four tabs or exit. Switching tabs may reload a page. **History** keeps up to 40 recent page addresses per profile. Use **Clear history** to remove the list. This does not clear WebView cookies or sign you out. WebView site data may be shared across TV profiles.
+Press **Back** to open the menu. From there you can return to the previous page, search, paste, manage up to four tabs or exit. Switching tabs may reload a page. **History** lists up to 40 recent addresses. Turn on **Save history** to keep them across sessions. **Clear history** removes the list and keeps you signed in.
+
+Android 9 and later keep saved sessions separate by profile. **Clear site data** closes the browser and schedules cleanup for its next launch. If cleanup fails, the browser opens a fresh temporary session and retries the next time it opens. WebView can leave temporary files on disk until then. Bookmarks and history are separate. Android 8 supports temporary sessions only.
 
 </details>
 
@@ -243,11 +247,13 @@ Press **Back** to open the menu. From there you can return to the previous page,
 
 On **Windows, Arch Linux and CachyOS**, open **Streaming services** to use YouTube, Crunchyroll, Netflix, Prime Video or Disney+ through their official websites in the built-in Chromium browser. **Open Browser** opens the bookmarks page. You can enter a web address, manage tabs and history, and choose a temporary or remembered browser session. Each service controls sign-in and playback. Protected video may require Widevine and compatible codecs, and some services restrict playback in embedded browsers.
 
+**Keyboard shortcuts** · Use **Ctrl+Plus** or **Ctrl+Minus** to change page zoom and **Ctrl+0** to reset it. **Shift+F11** expands a visible video. Press **Esc** to return to the page.
+
 **Save a page** with the star on the toolbar or **Ctrl+D**. To rearrange two or more bookmarks, open a new tab, choose **Edit**, select a tile, then choose **Move bookmark** and its new position. **Back** cancels the move.
 
 **Browse with a controller** using **LB** to toggle the pointer over the page and toolbar. Move it with the right stick or D-pad and press **A** to click. **RB** switches tabs. Use **F2** on a keyboard to focus the toolbar or **Ctrl+L** to enter an address.
 
-**Choose what to keep.** All browser tabs share one session. Streaming shortcuts use separate sessions. A temporary session discards its site data when you close the browser. Bookmarks and saved history are separate, unencrypted files in your profile. Open **History → Save history on this device** to keep up to 100 eligible addresses. Turning it off deletes the saved history file.
+**Choose what to keep.** All browser tabs share one session. Streaming shortcuts use separate sessions. A temporary session uses separate site data. If a saved session is locked or cleanup is pending, the browser can open temporarily and retry cleanup on the next launch. Bookmarks and saved history are separate, unencrypted files in your profile. Open **History → Save history on this device** to keep up to 100 eligible addresses. Turning it off deletes the saved history file.
 
 **On a handheld** such as a ROG Ally running Windows or Arch-based Linux, you can search for a title without switching to the desktop or tapping small controls. **On a TV**, you can leave the handheld in its dock and use a gamepad from the couch, even on websites designed for a mouse.
 
@@ -368,7 +374,7 @@ Windows, Linux and Android TV update independently. Use the update check on your
 
 **Optional edition for a dedicated media PC.** This separate system boots straight into ArkNchill on an x86_64 UEFI computer. You can use all three apps above without installing it.
 
-[ISO 0.8, USB setup and app update 1.7.4](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installing the system erases the selected drive.** Back it up first.
+[ISO 0.8, USB setup and app update 1.7.5](https://github.com/MateuszArk/ArkNchill/releases/tag/os-app) · **Installing the system erases the selected drive.** Back it up first.
 
 <details>
 <summary><strong>Live mode, displays, controls and system updates</strong></summary>
